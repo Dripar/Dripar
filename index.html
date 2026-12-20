@@ -1,468 +1,1161 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="ember">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dripar Gupta - Software Engineer | Python, Node.js, AI Agents</title>
-  <meta name="description" content="Dripar Gupta - Software Engineer at Webkul and UnoPim open-source maintainer. Python, Node.js, PHP/Laravel, AI agents, LLMs, n8n and Zapier automation.">
-  <meta property="og:title" content="Dripar Gupta - Software Engineer">
-  <meta property="og:description" content="Software Engineer at Webkul | UnoPim open-source maintainer | Python, Node.js, AI Agents, n8n & Zapier automation.">
-  <meta property="og:url" content="https://dripar.github.io/Dripar/">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://dripar.github.io/Dripar/assets/img/image.jpeg">
-  <meta name="twitter:card" content="summary">
-  <meta name="google-site-verification" content="AonfzJBrxuLc3Obzd6gtq59VYwqOTXUwQbF22kDvlL4" />
-  <link rel="canonical" href="https://dripar.github.io/Dripar/">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Dripar Gupta",
-    "jobTitle": "Software Engineer",
-    "worksFor": { "@type": "Organization", "name": "Webkul" },
-    "address": { "@type": "PostalAddress", "addressLocality": "Noida", "addressCountry": "IN" },
-    "url": "https://dripar.github.io/Dripar/",
-    "image": "https://dripar.github.io/Dripar/assets/img/image.jpeg",
-    "knowsAbout": ["Python", "Node.js", "AI Agents", "LLMs", "PHP", "Laravel", "n8n", "Zapier", "UnoPim"],
-    "sameAs": [
-      "https://www.linkedin.com/in/dripar",
-      "https://github.com/dripar-webkul",
-      "https://github.com/Dripar",
-      "https://unopim.com/author/dripargupta-akeneo/"
-    ]
-  }
-  </script>
-  <link rel="icon" href="assets/img/favicon.ico">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/css/styles.css">
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <!-- Particle.js -->
-  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dripar Gupta - Software Engineer | Python, Node.js, AI Agents</title>
+<meta name="description" content="Dripar Gupta - Software Engineer at Webkul. UnoPim open-source maintainer. Python, Node.js, PHP/Laravel, AI Agents, n8n and Zapier automation.">
+<script>(function(){var L=['paper','sky','blush','mint'],t=null;try{t=localStorage.getItem('dg-theme')}catch(e){}
+if(!t){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)?'paper':'ember'}
+var d=document.documentElement;d.setAttribute('data-theme',t);d.setAttribute('data-mode',L.indexOf(t)>-1?'light':'dark')})()</script>
+<link rel="canonical" href="https://dripar.github.io/Dripar/">
+<meta property="og:title" content="Dripar Gupta - Software Engineer">
+<meta property="og:description" content="Software Engineer at Webkul | UnoPim open-source maintainer | Python, Node.js, AI Agents, n8n &amp; Zapier automation.">
+<meta property="og:url" content="https://dripar.github.io/Dripar/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://dripar.github.io/Dripar/assets/img/image.jpeg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/img/favicon.ico">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Dripar Gupta","jobTitle":"Software Engineer","worksFor":{"@type":"Organization","name":"Webkul"},"address":{"@type":"PostalAddress","addressLocality":"Noida","addressRegion":"Uttar Pradesh","addressCountry":"IN"},"url":"https://dripar.github.io/Dripar/","image":"https://dripar.github.io/Dripar/assets/img/image.jpeg","sameAs":["https://www.linkedin.com/in/dripar","https://github.com/dripar-webkul","https://github.com/Dripar","https://unopim.com/author/dripargupta-akeneo/"],"knowsAbout":["Python","Node.js","PHP","Laravel","AI Agents","LLM Integration","RAG","Model Context Protocol","UnoPim","Zapier","n8n","REST APIs"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+@property --ang{syntax:'<angle>';initial-value:0deg;inherits:false}
+:root,[data-theme="ember"]{
+  --bg:#0a090f;--panel:#121019;--panel2:#171420;--line:#231f2f;--line2:#342d46;
+  --tx:#ece6ee;--mut:#9a8fa3;--dim:#5d5568;
+  --g:#ff7a3d;--gr:255,122,61;--cy:#4fe3d0;--cr:79,227,208;--am:#ffc857;--pk:#ff3d8b;--vi:#b28dff;--on:#1a0a02}
+[data-theme="aurora"]{
+  --bg:#060b10;--panel:#0b1218;--panel2:#0f171f;--line:#1a2630;--line2:#293a47;
+  --tx:#d9e6e2;--mut:#7f9690;--dim:#4b5e5a;
+  --g:#2dffb2;--gr:45,255,178;--cy:#4cc9f0;--cr:76,201,240;--am:#ffd166;--pk:#ff5d8f;--vi:#b79cff;--on:#001a0f}
+[data-theme="ocean"]{
+  --bg:#050a16;--panel:#0a1224;--panel2:#0e182e;--line:#172340;--line2:#243459;
+  --tx:#dfe8f8;--mut:#8394b5;--dim:#4d5b7c;
+  --g:#4aa8ff;--gr:74,168,255;--cy:#22e1d0;--cr:34,225,208;--am:#ffd166;--pk:#ff6b9d;--vi:#a78bfa;--on:#021226}
+[data-theme="orchid"]{
+  --bg:#0a0612;--panel:#120c1d;--panel2:#181026;--line:#251a38;--line2:#382853;
+  --tx:#efe6f8;--mut:#a08fb8;--dim:#62547a;
+  --g:#d77bff;--gr:215,123,255;--cy:#ff8bd0;--cr:255,139,208;--am:#ffd166;--pk:#ff5d73;--vi:#7ee0ff;--on:#1a0626}
+:root{--tg:var(--g);--tgr:var(--gr);--tcy:var(--cy);--tcr:var(--cr);--tam:var(--am);--tpk:var(--pk);--ok:#3ddc97;--bad:#ff5d73;--mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;--sans:Inter,system-ui,sans-serif}
+
+[data-theme="paper"]{
+  --bg:#f7f3ec;--panel:#ffffff;--panel2:#f1ece3;--line:#e3dccf;--line2:#cfc5b3;
+  --tx:#1d1a17;--mut:#5f574d;--dim:#8a8174;
+  --g:#d9480f;--gr:217,72,15;--cy:#0b7a75;--cr:11,122,117;--am:#a35f00;--pk:#c2255c;--vi:#6741d9;--on:#ffffff;--ok:#0f9d62;--bad:#d6334f;
+  --tg:#ff8a50;--tgr:255,138,80;--tcy:#4fe3d0;--tcr:79,227,208;--tam:#ffc857;--tpk:#ff4d94}
+[data-theme="sky"]{
+  --bg:#f2f7fc;--panel:#ffffff;--panel2:#eaf1f9;--line:#d9e4f0;--line2:#bccbdc;
+  --tx:#0f1b2d;--mut:#50627a;--dim:#7f90a6;
+  --g:#1c64f2;--gr:28,100,242;--cy:#0a8f86;--cr:10,143,134;--am:#a35f00;--pk:#d1246b;--vi:#6d4bd8;--on:#ffffff;--ok:#0f9d62;--bad:#d6334f;
+  --tg:#4aa8ff;--tgr:74,168,255;--tcy:#22e1d0;--tcr:34,225,208;--tam:#ffd166;--tpk:#ff6b9d}
+[data-theme="blush"]{
+  --bg:#fbf3f6;--panel:#ffffff;--panel2:#f6e9ee;--line:#ecd9e0;--line2:#d9bcc8;
+  --tx:#26121b;--mut:#6e4f5c;--dim:#9b7f8b;
+  --g:#c2255c;--gr:194,37,92;--cy:#7048e8;--cr:112,72,232;--am:#a35f00;--pk:#e8590c;--vi:#0b7285;--on:#ffffff;--ok:#0f9d62;--bad:#d6334f;
+  --tg:#ff6b9d;--tgr:255,107,157;--tcy:#b79cff;--tcr:183,156,255;--tam:#ffd166;--tpk:#ff8a50}
+[data-theme="mint"]{
+  --bg:#f1f8f4;--panel:#ffffff;--panel2:#e6f1ea;--line:#d3e5da;--line2:#b3cfbf;
+  --tx:#10211a;--mut:#4a6357;--dim:#7b9487;
+  --g:#0b7a4b;--gr:11,122,75;--cy:#1c64f2;--cr:28,100,242;--am:#a35f00;--pk:#c2255c;--vi:#6741d9;--on:#ffffff;--ok:#0f9d62;--bad:#d6334f;
+  --tg:#2dffb2;--tgr:45,255,178;--tcy:#4cc9f0;--tcr:76,201,240;--tam:#ffd166;--tpk:#ff5d8f}
+/* terminal stays dark in every theme */
+.tw{--g:var(--tg);--gr:var(--tgr);--cy:var(--tcy);--cr:var(--tcr);--am:var(--tam);--pk:var(--tpk);
+  --tx:#ece6ee;--mut:#9a8fa3;--dim:#6a6177;--panel:#121019;--panel2:#171420;--line:#231f2f;--line2:#342d46;--ok:#3ddc97;--bad:#ff5d73}
+.term{color:var(--tx)}
+/* light mode adjustments */
+[data-mode="light"] body::after{display:none}
+[data-mode="light"] .card,[data-mode="light"] .gwrap,[data-mode="light"] .code,[data-mode="light"] .metrics,[data-mode="light"] .pj .win{box-shadow:0 1px 2px rgba(40,28,12,.05),0 10px 28px rgba(40,28,12,.06)}
+[data-mode="light"] .tw{box-shadow:0 24px 60px rgba(40,28,12,.28),0 0 50px rgba(var(--gr),.12)}
+[data-mode="light"] .pj:hover .win{box-shadow:0 22px 44px rgba(40,28,12,.16)}
+[data-mode="light"] .hero::before{background:radial-gradient(620px 440px at 80% 28%,rgba(var(--gr),.14),transparent 70%),radial-gradient(520px 440px at 5% 85%,rgba(var(--cr),.12),transparent 70%)}
+[data-mode="light"] .links a.res:hover,[data-mode="light"] .btn.pri{color:#fff}
+[data-mode="light"] .hero h1 .l2{filter:none}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:var(--sans);line-height:1.65;overflow-x:hidden;transition:background .4s}
+body::before{content:"";position:fixed;inset:0;z-index:-2;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:56px 56px;opacity:.3;
+  -webkit-mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 75%)}
+body::after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.016) 0 1px,transparent 1px 3px)}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--g);color:var(--on)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+section{padding:96px 0;position:relative;scroll-margin-top:20px}
+#prog{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--g),var(--pk));z-index:200;box-shadow:0 0 12px var(--g)}
+#glow{position:fixed;width:560px;height:560px;border-radius:50%;pointer-events:none;z-index:-1;left:0;top:0;background:radial-gradient(circle,rgba(var(--gr),.1),transparent 65%);transform:translate(-50%,-50%);opacity:0;transition:opacity .4s}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:90;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{height:56px;display:flex;align-items:center;justify-content:space-between;font-family:var(--mono);font-size:.8rem}
+.brand{display:flex;align-items:center;gap:10px;color:var(--g);font-weight:700}
+.brand i{width:8px;height:8px;border-radius:50%;background:var(--g);animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(var(--gr),.7)}70%,100%{box-shadow:0 0 0 9px rgba(var(--gr),0)}}
+.links{display:flex;gap:4px;align-items:center}
+.links a{white-space:nowrap;padding:6px 9px;color:var(--mut);border:1px solid transparent;border-radius:4px;transition:.2s}
+.links a:hover{color:var(--g);border-color:var(--line2)}
+.links a.res{border-color:var(--g);color:var(--g);margin-left:6px}
+.links a.res:hover{background:var(--g);color:var(--on)}
+.sw{display:flex;gap:6px;margin-left:10px;padding-left:10px;border-left:1px solid var(--line2)}
+.sw button{width:16px;height:16px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0;transition:.2s}
+.sw button:hover{transform:scale(1.25)}
+.sw button.on{border-color:var(--tx)}
+.kbtn{white-space:nowrap;font:inherit;font-size:.7rem;color:var(--mut);background:var(--panel);border:1px solid var(--line2);border-radius:4px;padding:3px 8px;cursor:pointer;margin-left:8px}
+.kbtn:hover,.mbtn:hover{color:var(--g);border-color:var(--g)}
+.mbtn{white-space:nowrap;font:inherit;font-size:.7rem;color:var(--mut);background:var(--panel);border:1px solid var(--line2);border-radius:4px;padding:3px 9px;cursor:pointer;margin-left:8px}
+#clock{color:var(--dim);margin-left:12px;white-space:nowrap}
+@media(max-width:1400px){#clock{display:none}}
+.menu{display:none;background:none;border:1px solid var(--line2);color:var(--g);font-family:var(--mono);padding:4px 10px;border-radius:4px;cursor:pointer}
+
+/* heads */
+.sh{display:flex;align-items:center;gap:14px;margin-bottom:12px;font-family:var(--mono)}
+.sh .idx{color:var(--g);font-size:.8rem;border:1px solid rgba(var(--gr),.6);background:linear-gradient(135deg,rgba(var(--gr),.18),rgba(var(--cr),.14));padding:1px 9px;border-radius:3px}
+.sh h2{font-size:clamp(1.4rem,3vw,2rem);font-weight:700;letter-spacing:-.02em}
+.sh h2::after{content:"_";color:var(--g);animation:blink 1s steps(1) infinite}
+.sh .ln{flex:1;height:1px;background:linear-gradient(90deg,var(--line2),transparent)}
+@keyframes blink{50%{opacity:0}}
+.sub{color:var(--mut);max-width:640px;margin-bottom:36px;font-size:.95rem}
+.sub em{font-style:normal;color:var(--am);font-family:var(--mono);font-size:.8rem;border:1px solid rgba(255,200,87,.3);padding:0 6px;border-radius:3px;display:inline-block;margin-top:6px}
+
+/* hero */
+.hero{min-height:100vh;padding:110px 0 60px;display:flex;align-items:center;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(620px 440px at 80% 28%,rgba(var(--gr),.17),transparent 70%),radial-gradient(520px 440px at 5% 85%,rgba(var(--cr),.13),transparent 70%),radial-gradient(400px 300px at 50% 0%,rgba(255,61,139,.07),transparent 70%)}
+#bg{position:absolute;inset:0;z-index:-1;width:100%;height:100%}
+.hero-grid{display:grid;grid-template-columns:1fr 1.08fr;gap:44px;align-items:center}
+.tagline{font-family:var(--mono);font-size:.78rem;color:var(--am);margin-bottom:16px;display:flex;gap:10px;flex-wrap:wrap}
+.tagline span{border:1px solid rgba(255,200,87,.35);background:rgba(255,200,87,.05);padding:2px 9px;border-radius:3px}
+.hero h1{font-family:var(--mono);font-size:clamp(2.2rem,5.4vw,3.9rem);line-height:1.04;letter-spacing:-.045em;font-weight:700;margin-bottom:18px}
+.hero h1 .l2{background:linear-gradient(90deg,var(--g),var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(var(--gr),.35))}
+.role{font-family:var(--mono);color:var(--cy);font-size:1rem;min-height:1.7em;margin-bottom:16px}
+.role::before{content:"> ";color:var(--dim)}
+.role::after{content:"\2588";margin-left:3px;animation:blink 1s steps(1) infinite;color:var(--cy)}
+.lead{color:var(--mut);max-width:500px;margin-bottom:26px}
+.lead b{color:var(--tx);font-weight:500}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{font-family:var(--mono);font-size:.82rem;padding:11px 18px;border:1px solid var(--line2);border-radius:4px;transition:.2s;cursor:pointer;background:transparent;color:var(--tx);display:inline-flex;gap:8px;align-items:center}
+.btn:hover{border-color:var(--g);color:var(--g);transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--g)}
+.btn.pri{background:linear-gradient(120deg,var(--g),var(--pk));color:var(--on);border-color:transparent;font-weight:700}
+.btn.pri:hover{color:var(--on);box-shadow:3px 3px 0 rgba(var(--gr),.45)}
+.btn:disabled{opacity:.5;cursor:not-allowed;transform:none;box-shadow:none}
+
+/* terminal */
+.tw{padding:1.5px;border-radius:10px;background:conic-gradient(from var(--ang),var(--g),var(--cy),var(--pk),var(--g));animation:spin 7s linear infinite;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 70px rgba(var(--gr),.1)}
+@keyframes spin{to{--ang:360deg}}
+.term{background:color-mix(in srgb,var(--panel) 96%,#000);border-radius:9px;overflow:hidden;font-family:var(--mono);font-size:.8rem}
+.tbar{display:flex;align-items:center;gap:7px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--panel2)}
+.tbar i{width:10px;height:10px;border-radius:50%;background:#2c3a41}
+.tbar i:nth-child(1){background:#ff5f57}.tbar i:nth-child(2){background:#febc2e}.tbar i:nth-child(3){background:#28c840}
+.tbar span{margin-left:10px;color:var(--dim);font-size:.72rem}
+#tout{height:372px;overflow-y:auto;padding:14px 16px 4px;scrollbar-width:thin;scrollbar-color:var(--line2) transparent;cursor:text}
+#tout .ln{white-space:pre-wrap;word-break:break-word;margin-bottom:3px;line-height:1.6}
+.ln .p{color:var(--g)}.ln .h{color:var(--cy)}.ln .a{color:var(--am)}.ln .m{color:var(--mut)}.ln .k{color:var(--pk)}
+.ln a{color:var(--cy);border-bottom:1px dashed var(--cy)}.ln a:hover{color:var(--g);border-color:var(--g)}
+.tin{display:flex;gap:8px;align-items:center;padding:6px 16px 12px}
+.tin .p{color:var(--g);white-space:nowrap}
+#tin{flex:1;background:none;border:0;outline:0;color:var(--tx);font:inherit;caret-color:var(--g);min-width:0}
+.chips{display:flex;gap:6px;flex-wrap:wrap;padding:0 16px 14px}
+.chips button{font:inherit;font-size:.7rem;background:transparent;border:1px solid var(--line2);color:var(--mut);padding:3px 9px;border-radius:3px;cursor:pointer;transition:.15s}
+.chips button:hover{color:var(--g);border-color:var(--g)}
+.nf{display:grid;grid-template-columns:auto 1fr;gap:18px;margin:6px 0}
+.nf pre{color:var(--g);line-height:1.15;font-size:.72rem}
+
+/* metrics */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line2);border-radius:6px;background:var(--panel);margin-top:-10px;overflow:hidden}
+.mt{padding:24px 22px;border-right:1px solid var(--line);position:relative}
+.mt:last-child{border:0}
+.mt b{font-family:var(--mono);font-size:2.2rem;font-weight:700;display:block;line-height:1.1;background:linear-gradient(120deg,var(--g),var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent}
+.mt span{font-family:var(--mono);font-size:.74rem;color:var(--mut)}
+.mt::before{content:"";position:absolute;top:0;left:0;width:34px;height:2px;background:linear-gradient(90deg,var(--g),var(--pk))}
+
+/* about */
+.about{display:grid;grid-template-columns:1.5fr .8fr;gap:36px}
+.about p{color:var(--mut);margin-bottom:14px}
+.about p b{color:var(--tx);font-weight:500}
+.card{background:var(--panel);border:1px solid var(--line2);border-radius:6px;position:relative}
+.card::before,.card::after{content:"";position:absolute;width:10px;height:10px;border:2px solid var(--g)}
+.card::before{top:-1px;left:-1px;border-right:0;border-bottom:0}
+.card::after{bottom:-1px;right:-1px;border-left:0;border-top:0}
+.kv{padding:22px;font-family:var(--mono);font-size:.8rem;display:grid;gap:14px;align-self:start}
+.kv small{display:block;color:var(--dim);font-size:.68rem;text-transform:uppercase;letter-spacing:.1em}
+.kv a:hover{color:var(--g)}
+
+/* graph */
+.gwrap{display:grid;grid-template-columns:1fr 290px;border:1px solid var(--line2);border-radius:6px;background:var(--panel);overflow:hidden}
+#gcv{width:100%;height:580px;display:block;cursor:grab;touch-action:pan-y;background:radial-gradient(circle at 50% 50%,rgba(var(--gr),.06),transparent 60%)}
+#gcv.drag{cursor:grabbing}
+.gside{border-left:1px solid var(--line2);padding:22px;font-family:var(--mono);font-size:.78rem;display:flex;flex-direction:column;gap:14px;background:var(--panel2)}
+.gside h3{font-size:1rem;color:var(--tx)}
+.gside .grp{font-size:.68rem;text-transform:uppercase;letter-spacing:.1em}
+.gside p{font-family:var(--sans);color:var(--mut);font-size:.88rem;line-height:1.55}
+.legend{margin-top:auto;display:grid;gap:6px;color:var(--mut);font-size:.72rem}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px}
+.hint{color:var(--dim);font-size:.7rem}
+
+/* sync lab */
+.lab{display:grid;grid-template-columns:.85fr 1.1fr 1fr;gap:16px;font-family:var(--mono);font-size:.8rem}
+.ed{padding:22px;display:grid;gap:14px;align-content:start}
+.eh{display:flex;justify-content:space-between;align-items:center;color:var(--g);font-weight:700}
+.eh small{color:var(--dim);font-weight:400}
+.ed label{display:grid;gap:6px;color:var(--mut);font-size:.68rem;text-transform:uppercase;letter-spacing:.08em}
+.ed input,.ed select{background:var(--panel2);border:1px solid var(--line2);color:var(--tx);padding:10px 12px;border-radius:5px;font:inherit;font-size:.85rem;outline:0;width:100%}
+.ed input:focus,.ed select:focus{border-color:var(--g);box-shadow:0 0 0 3px rgba(var(--gr),.16)}
+.chk{display:flex!important;grid-template-columns:none;align-items:center;gap:8px;text-transform:none!important;letter-spacing:0!important;font-size:.74rem!important;cursor:pointer}
+.chk input{width:auto;accent-color:var(--g)}
+.pay{display:flex;flex-direction:column;overflow:hidden}
+.ph{display:flex;justify-content:space-between;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--panel2);color:var(--dim);font-size:.7rem}
+.ph b{color:var(--am);font-weight:500}
+.pay pre{padding:14px 16px;font-size:.73rem;line-height:1.6;overflow:auto;flex:1;min-height:210px;white-space:pre-wrap;word-break:break-word}
+.jk{color:var(--cy)}.js{color:var(--am)}.jn{color:var(--g)}.jb{color:var(--pk)}
+.log{border-top:1px solid var(--line);height:150px;overflow:auto;padding:10px 16px;font-size:.68rem;color:var(--mut);line-height:1.7;background:color-mix(in srgb,var(--bg) 60%,var(--panel))}
+.log .ok{color:var(--ok)}.log .bad{color:var(--bad)}.log .t{color:var(--dim)}
+.chs{padding:4px 0}
+.chh{padding:12px 18px;color:var(--dim);font-size:.7rem;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}
+.ch{display:flex;align-items:center;gap:12px;padding:12px 18px;border-bottom:1px solid var(--line);position:relative}
+.ch:last-child{border:0}
+.ch .nm{flex:1}.ch .nm b{font-weight:500;display:block;font-size:.84rem}.ch .nm small{color:var(--dim);font-size:.68rem}
+.st{font-size:.66rem;padding:3px 9px;border-radius:99px;border:1px solid var(--line2);color:var(--dim);min-width:104px;text-align:center;transition:.2s}
+.st.q{color:var(--am);border-color:rgba(255,200,87,.4)}
+.st.s{color:var(--cy);border-color:rgba(var(--cr),.5);animation:pl 1s infinite}
+.st.ok{color:var(--ok);border-color:rgba(61,220,151,.5);background:rgba(61,220,151,.07)}
+.st.f{color:var(--bad);border-color:rgba(255,93,115,.5);background:rgba(255,93,115,.07)}
+@keyframes pl{50%{opacity:.45}}
+.ch .pg{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--g),var(--cy))}
+
+/* agent */
+.agent{overflow:hidden}
+.ahd{display:flex;justify-content:space-between;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--panel2);font-family:var(--mono);font-size:.7rem;color:var(--dim);gap:10px;flex-wrap:wrap}
+.ahd b{color:var(--ok);font-weight:500}
+.amsg{height:360px;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:12px;font-size:.9rem;scrollbar-width:thin;scrollbar-color:var(--line2) transparent}
+.b{max-width:86%;padding:10px 14px;border-radius:10px;line-height:1.55;white-space:pre-wrap}
+.b.u{align-self:flex-end;background:linear-gradient(135deg,rgba(var(--gr),.24),rgba(var(--cr),.16));border:1px solid rgba(var(--gr),.4)}
+.b.a{align-self:flex-start;background:var(--panel2);border:1px solid var(--line2)}
+.b a{color:var(--cy);border-bottom:1px dashed var(--cy)}
+.tr{align-self:flex-start;font-family:var(--mono);font-size:.7rem;color:var(--dim);display:grid;gap:3px;padding-left:4px}
+.tr .t{color:var(--cy)}.tr .r{color:var(--ok)}
+.achips{display:flex;gap:8px;flex-wrap:wrap;padding:0 18px 14px}
+.achips button{font-family:var(--mono);font-size:.72rem;background:transparent;border:1px solid var(--line2);color:var(--mut);padding:5px 11px;border-radius:99px;cursor:pointer;transition:.15s}
+.achips button:hover{color:var(--g);border-color:var(--g);background:rgba(var(--gr),.07)}
+#aform{display:flex;border-top:1px solid var(--line);font-family:var(--mono)}
+#aform span{padding:14px 0 14px 18px;color:var(--g)}
+#ainp{flex:1;background:none;border:0;outline:0;color:var(--tx);font:inherit;font-size:.85rem;padding:14px 12px;min-width:0}
+#aform button{background:none;border:0;border-left:1px solid var(--line);color:var(--g);font:inherit;padding:0 22px;cursor:pointer}
+#aform button:hover{background:var(--g);color:var(--on)}
+
+/* stack */
+.code{background:var(--panel);border:1px solid var(--line2);border-radius:6px;font-family:var(--mono);font-size:.84rem;line-height:1.9;padding:22px 24px;overflow-x:auto}
+.code .ky{color:var(--cy)}.code .st2{color:var(--am)}.code .br{color:var(--dim)}.code .cm{color:var(--dim)}
+.code .it{color:var(--g);cursor:default;padding:0 2px;border-radius:2px;transition:.15s}
+.code .it:hover{background:var(--g);color:var(--on)}
+.code .ln-n{color:var(--dim);display:inline-block;width:28px;user-select:none}
+
+/* git log */
+.glog{position:relative;padding-left:44px}
+.glog::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:repeating-linear-gradient(var(--line2) 0 6px,transparent 6px 10px)}
+.cm-wrap{position:relative;margin-bottom:22px}
+.cm-wrap::before{content:"";position:absolute;left:-40px;top:20px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--am)}
+.cm-wrap.head::before{border-color:var(--g);background:var(--g);box-shadow:0 0 14px var(--g)}
+.cm{padding:22px 24px;transition:.25s}
+.cm:hover{border-color:var(--g)}
+.cm .meta{font-family:var(--mono);font-size:.74rem;color:var(--mut);line-height:1.7;margin-bottom:12px}
+.cm .hash{color:var(--am)}.cm .ref{color:var(--cy)}.cm .ref b{color:var(--g);font-weight:500}
+.cm h3{font-family:var(--mono);font-size:1.05rem;margin-bottom:2px}
+.cm .co{color:var(--g);font-family:var(--mono);font-size:.82rem;margin-bottom:12px}
+.cm ul{list-style:none;display:grid;gap:7px}
+.cm li{color:var(--mut);font-size:.9rem;padding-left:20px;position:relative}
+.cm li::before{content:"+";position:absolute;left:0;color:var(--g);font-family:var(--mono)}
+.cm li b{color:var(--tx);font-weight:500}
+
+/* projects */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:20px}
+.pj{perspective:900px}
+.pj .win{transform:rotateX(var(--rx,0)) rotateY(var(--ry,0));transition:transform .15s,border-color .25s;height:100%;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line2);border-radius:6px;overflow:hidden}
+.pj:hover .win{border-color:var(--g);box-shadow:0 20px 50px rgba(0,0,0,.5),0 0 40px rgba(var(--gr),.1)}
+.pj .wb{display:flex;gap:6px;align-items:center;padding:9px 13px;background:var(--panel2);border-bottom:1px solid var(--line);font-family:var(--mono);font-size:.7rem;color:var(--dim)}
+.pj .wb i{width:8px;height:8px;border-radius:50%;background:#2c3a41}
+.pj .wb span{margin-left:8px}
+.pj .bd{padding:22px;display:flex;flex-direction:column;flex:1}
+.pj h3{font-family:var(--mono);font-size:1.02rem;margin-bottom:10px}
+.pj h3 em{font-style:normal;color:var(--g)}
+.pj p{color:var(--mut);font-size:.88rem;flex:1;margin-bottom:16px}
+.tg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px;font-family:var(--mono);font-size:.7rem}
+.tg span{color:var(--cy)}.tg span::before{content:"["}.tg span::after{content:"]"}
+.pj .go{font-family:var(--mono);font-size:.78rem;color:var(--g)}
+.pj .go:hover{text-decoration:underline}
+.pj.big{grid-column:1/-1}
+.pj.big .win{border-color:rgba(var(--gr),.35);background:linear-gradient(135deg,rgba(var(--gr),.07),transparent 50%),var(--panel)}
+.badge{position:absolute;top:10px;right:12px;font-family:var(--mono);font-size:.62rem;color:var(--on);background:linear-gradient(120deg,var(--g),var(--pk));padding:1px 7px;border-radius:2px;font-weight:700}
+
+/* contact */
+.ct{padding:34px;font-family:var(--mono)}
+.ct .cmd{color:var(--g);margin-bottom:18px;font-size:.9rem}
+.ct .cmd span{color:var(--dim)}
+.crow{display:flex;align-items:center;gap:14px;padding:13px 0;border-top:1px dashed var(--line2);font-size:.85rem;flex-wrap:wrap}
+.crow .k{color:var(--am);width:110px}
+.crow a.v{color:var(--tx);flex:1;word-break:break-all}
+.crow a.v:hover{color:var(--g)}
+.crow button{font:inherit;font-size:.7rem;color:var(--mut);background:none;border:1px solid var(--line2);padding:3px 10px;border-radius:3px;cursor:pointer}
+.crow button:hover{color:var(--g);border-color:var(--g)}
+footer{border-top:1px solid var(--line);padding:26px 0;font-family:var(--mono);font-size:.74rem;color:var(--dim)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+
+/* sku */
+.sku{display:grid;grid-template-columns:1fr 1.1fr;gap:16px;font-family:var(--mono);font-size:.8rem}
+.pdp{padding:22px}
+.pdh{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;gap:10px}
+.skuid{color:var(--am);font-size:.72rem;display:block}
+.pdh b{font-size:1.15rem;font-weight:700}
+.en{font-size:.66rem;color:var(--ok);border:1px solid color-mix(in srgb,var(--ok) 50%,transparent);background:color-mix(in srgb,var(--ok) 10%,transparent);padding:2px 10px;border-radius:99px}
+.comp{display:flex;align-items:center;gap:12px;color:var(--mut);font-size:.7rem;margin-bottom:16px}
+.cbar{flex:1;height:6px;background:var(--panel2);border-radius:9px;overflow:hidden;border:1px solid var(--line)}
+.cbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--g),var(--pk));transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.comp b{color:var(--g);min-width:38px;text-align:right}
+.locs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}
+.locs button,.chtabs button{font:inherit;font-size:.72rem;background:transparent;border:1px solid var(--line2);color:var(--mut);padding:5px 12px;border-radius:4px;cursor:pointer;transition:.15s}
+.locs button:hover,.chtabs button:hover{color:var(--g);border-color:var(--g)}
+.locs button.on,.chtabs button.on{background:var(--g);border-color:var(--g);color:var(--on);font-weight:700}
+.attrs{display:grid;gap:0;border:1px solid var(--line);border-radius:5px;overflow:hidden}
+.at{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:9px 12px;border-bottom:1px solid var(--line);align-items:start}
+.at:last-child{border:0}
+.at:nth-child(odd){background:color-mix(in srgb,var(--panel2) 60%,transparent)}
+.al{color:var(--dim);font-size:.68rem;padding-top:2px}
+.av{font-family:var(--sans);font-size:.86rem;line-height:1.5;word-break:break-word}
+.av .ch2{display:inline-block;font-family:var(--mono);font-size:.68rem;color:var(--cy);border:1px solid color-mix(in srgb,var(--cy) 40%,transparent);padding:0 7px;border-radius:99px;margin:0 4px 4px 0}
+.buy{display:flex;align-items:center;gap:14px;margin-top:16px;flex-wrap:wrap}
+.buy small{color:var(--dim);font-size:.68rem}
+.exp{display:flex;flex-direction:column;overflow:hidden}
+.chtabs{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid var(--line);background:var(--panel2);flex-wrap:wrap}
+.exh{display:flex;justify-content:space-between;align-items:center;padding:9px 16px;border-bottom:1px solid var(--line);color:var(--dim);font-size:.68rem;gap:10px;flex-wrap:wrap}
+.mini{font:inherit;font-size:.68rem;color:var(--mut);background:none;border:1px solid var(--line2);padding:2px 10px;border-radius:3px;cursor:pointer;margin-left:6px}
+.mini:hover{color:var(--g);border-color:var(--g)}
+#exout{padding:14px 16px;font-size:.72rem;line-height:1.6;overflow:auto;flex:1;min-height:420px;max-height:520px;white-space:pre-wrap;word-break:break-word}
+@media(max-width:1000px){.sku{grid-template-columns:1fr}#exout{min-height:300px}}
+@media(max-width:520px){.at{grid-template-columns:1fr;gap:2px}}
+
+/* palette */
+#pal{position:fixed;inset:0;z-index:500;background:rgba(0,0,0,.62);backdrop-filter:blur(4px);display:none;align-items:flex-start;justify-content:center;padding-top:14vh}
+#pal.open{display:flex}
+.pbox{width:min(580px,92vw);background:var(--panel);border:1px solid var(--line2);border-radius:10px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.7),0 0 60px rgba(var(--gr),.12);font-family:var(--mono)}
+.pbox input{width:100%;padding:16px 18px;background:none;border:0;border-bottom:1px solid var(--line);color:var(--tx);font:inherit;font-size:.9rem;outline:0}
+.pl{max-height:330px;overflow:auto}
+.pi{padding:10px 18px;display:flex;justify-content:space-between;font-size:.8rem;cursor:pointer;color:var(--mut);gap:12px}
+.pi.on{background:rgba(var(--gr),.13);color:var(--tx)}
+.pi small{color:var(--dim)}
+.pf{padding:8px 18px;border-top:1px solid var(--line);font-size:.66rem;color:var(--dim)}
+
+/* boot */
+#boot{position:fixed;inset:0;background:#030306;z-index:999;display:flex;align-items:center;justify-content:center;transition:opacity .5s}
+#boot pre{font-family:var(--mono);font-size:.8rem;color:var(--tg);line-height:1.7;padding:24px;max-width:560px;width:100%;white-space:pre-wrap}
+#boot .skip{position:absolute;bottom:24px;font-family:var(--mono);font-size:.7rem;color:var(--dim)}
+#boot.out{opacity:0;pointer-events:none}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:1000px){.lab{grid-template-columns:1fr}}
+@media(max-width:900px){
+  .hero-grid,.about,.gwrap{grid-template-columns:1fr}
+  .gside{border-left:0;border-top:1px solid var(--line2)}
+  #gcv{height:460px}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .mt:nth-child(2){border-right:0}.mt:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .menu{display:block}
+  .links{display:none;position:absolute;top:56px;left:0;right:0;flex-direction:column;background:var(--panel);padding:14px;border-bottom:1px solid var(--line2);align-items:stretch}
+  .links.open{display:flex}
+  .sw{margin:8px 0 0;padding:8px 0 0;border-left:0;border-top:1px solid var(--line2)}
+  .sw button{width:22px;height:22px}
+  #clock,.kbtn{display:none}
+  section{padding:70px 0}
+  .nf{grid-template-columns:1fr}.nf pre{display:none}
+  .pgrid{grid-template-columns:1fr}
+  .b{max-width:94%}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
 </head>
-
 <body>
-  <!-- Particle Background -->
-  <div id="particles-js"></div>
+<div id="prog"></div><div id="glow"></div>
 
-  <!-- Navigation -->
-  <nav class="nav-container">
-    <div class="nav-content">
-      <div class="logo">DG</div>
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="resume.html" class="resume-nav-link"
-            style="color: var(--secondary-color); font-weight: 700;">Resume</a></li>
-        <!-- Theme Switcher -->
-        <li class="theme-switch-wrapper">
-          <button id="theme-toggle-btn" aria-label="Toggle Theme">
-            <i class="fas fa-desktop"></i>
-          </button>
-          <div class="theme-dropdown">
-            <button data-theme="light"><i class="fas fa-sun"></i> Light</button>
-            <button data-theme="dark"><i class="fas fa-moon"></i> Dark</button>
-            <button data-theme="system"><i class="fas fa-desktop"></i> System</button>
-          </div>
-        </li>
-      </ul>
-      <div class="hamburger">
-        <div class="line"></div>
-        <div class="line"></div>
-        <div class="line"></div>
+<nav>
+  <div class="wrap nav-in">
+    <a href="#home" class="brand"><i></i>dripar@portfolio:~$</a>
+    <button class="menu" id="menu">menu</button>
+    <div class="links" id="links">
+      <a href="#about">about</a><a href="#architecture">architecture</a><a href="#synclab">sync-lab</a><a href="#agent">ask</a><a href="#sku">sku</a><a href="#experience">experience</a><a href="#projects">projects</a><a href="#contact">contact</a>
+      <a href="resume.html" class="res">resume</a>
+      <span class="sw" id="sw"></span>
+      <button class="mbtn" id="mode" title="Light / dark mode"></button>
+      <button class="kbtn" id="kbtn" title="Command palette">Ctrl K</button>
+      <span id="clock"></span>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <canvas id="bg"></canvas>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="tagline"><span>Webkul</span><span>UnoPim Maintainer</span><span>Noida, IN</span></div>
+      <h1><span id="n1">DRIPAR</span><br><span class="l2" id="n2">GUPTA</span></h1>
+      <div class="role" id="role"></div>
+      <p class="lead">Software Engineer. UnoPim open-source maintainer (<b>11k+ GitHub stars</b>). Building AI-powered features, APIs, connectors, and <b>n8n &amp; Zapier</b> automation.</p>
+      <div class="cta">
+        <a href="#contact" class="btn pri">./get-in-touch</a>
+        <a href="resume.html" class="btn">cat resume.pdf</a>
+        <a href="https://github.com/Dripar" target="_blank" rel="noopener" class="btn">github &#8599;</a>
       </div>
     </div>
-  </nav>
+    <div class="tw"><div class="term" id="term" aria-label="Interactive terminal">
+      <div class="tbar"><i></i><i></i><i></i><span>dripar@portfolio: ~ &nbsp;(try: help, theme light)</span></div>
+      <div id="tout"></div>
+      <div class="tin"><span class="p">dripar@portfolio:~$</span><input id="tin" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="terminal input"></div>
+      <div class="chips" id="chips"></div>
+    </div></div>
+  </div>
+</header>
 
-  <!-- Hero Section -->
-  <section id="home" class="hero">
-    <div class="hero-content" data-aos="fade-up">
-      <h1 class="glitch" data-text="Dripar Gupta">Dripar Gupta</h1>
-      <p class="typewriter">Software Engineer | Python | Node.js | AI Agents | PHP/Laravel</p>
-      <p class="hero-subtitle">UnoPim open-source maintainer (11k+ GitHub stars). Building AI-powered features, APIs, connectors, and n8n &amp; Zapier automation.</p>
-      <div class="social-links">
-        <a href="https://linkedin.com/in/dripar" target="_blank" title="LinkedIn"><i
-            class="fab fa-linkedin"></i></a>
-        <a href="mailto:gd875665@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
-        <a href="https://wa.me/+918756653868?text=Hi" target="_blank" title="WhatsApp"><i
-            class="fab fa-whatsapp"></i></a>
-        <a href="https://github.com/Dripar" target="_blank" title="GitHub (Personal)"><i class="fab fa-github"></i></a>
-        <a href="https://github.com/dripar-webkul" target="_blank" title="GitHub (Work)"><i class="fab fa-github"></i></a>
+<div class="wrap">
+  <div class="metrics rv">
+    <div class="mt"><b data-n="11" data-s="k+">0</b><span>unopim github stars</span></div>
+    <div class="mt"><b data-n="100" data-s="+">0</b><span>merged pull requests</span></div>
+    <div class="mt"><b data-n="100" data-s="+">0</b><span>code reviews</span></div>
+    <div class="mt"><b data-n="4" data-s="+ yrs">0</b><span>backend experience</span></div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sh"><span class="idx">01</span><h2>about</h2><span class="ln"></span></div>
+    <div class="about rv">
+      <div>
+        <p>I'm a Software Engineer at <b>Webkul</b> with 4+ years of experience building backend systems, APIs, and automation, now focused on <b>Python, Node.js, and AI-powered applications</b>.</p>
+        <p>I'm a maintainer of <b>UnoPim</b>, Webkul's open-source Product Information Management (PIM) platform with 11k+ GitHub stars, with 100+ merged pull requests and 100+ code reviews across core, AI agent, data transfer, and admin API. I built the official UnoPim Zapier integration and the n8n-nodes-unopim community node, plus connectors for WooCommerce, Shopware, Odoo, BigCommerce, CS-Cart, and Bagisto.</p>
+        <p>I work with <b>LLMs, RAG, and MCP</b>, cloud storage (AWS S3, Azure, Cloudflare R2), Docker deployments, and Elasticsearch, Redis, MySQL, and MongoDB.</p>
       </div>
-      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem;">
-        <a href="#contact" class="btn btn-primary">Get In Touch</a>
-        <a href="resume.html" class="btn"
-          style="border: 2px solid var(--secondary-color); color: var(--secondary-color); background: transparent; backdrop-filter: blur(5px);">View
-          Full CV</a>
-      </div>
-    </div>
-  </section>
-  <!-- About Section -->
-  <section id="about" class="section">
-    <div class="container">
-      <h2 class="section-title" data-aos="fade-up">About Me</h2>
-      <div class="about-content" data-aos="fade-up" data-aos-delay="100">
-        <div class="about-text">
-          <p>
-            I'm a Software Engineer at Webkul with 4+ years of experience building backend systems, APIs, and automation, now focused on Python, Node.js, and AI-powered applications.
-            I'm a maintainer of UnoPim, Webkul's open-source Product Information Management (PIM) platform with 11k+ GitHub stars, with 100+ merged pull requests and 100+ code reviews across core, AI agent, data transfer, and admin API.
-            I built the official UnoPim Zapier integration and the n8n-nodes-unopim community node, plus connectors for WooCommerce, Shopware, Odoo, BigCommerce, CS-Cart, and Bagisto.
-            I work with LLMs, RAG, and MCP, cloud storage (AWS S3, Azure, Cloudflare R2), Docker deployments, and Elasticsearch, Redis, MySQL, and MongoDB.
-          </p>
-          <div class="info-grid">
-            <div class="info-item">
-              <i class="fas fa-map-marker-alt"></i>
-              <span>Noida, Uttar Pradesh</span>
-            </div>
-            <div class="info-item">
-              <i class="fas fa-phone"></i>
-              <span>+91 8756653868</span>
-            </div>
-            <div class="info-item">
-              <i class="fas fa-envelope"></i>
-              <span>gd875665@gmail.com</span>
-            </div>
-          </div>
-        </div>
+      <div class="card kv">
+        <div><small>location</small>Noida, Uttar Pradesh</div>
+        <div><small>phone</small><a href="tel:+918756653868">+91 8756653868</a></div>
+        <div><small>email</small><a href="mailto:gd875665@gmail.com">gd875665@gmail.com</a></div>
+        <div><small>currently</small>Software Engineer @ Webkul</div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Skills Section -->
-  <section id="skills" class="section">
-    <div class="container">
-      <h2 class="section-title" data-aos="fade-up">Technical Skills</h2>
-      <div class="skills-grid">
-        <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
-          <h3><i class="fas fa-code"></i> Languages & Frameworks</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">Node.js</span>
-            <span class="skill-tag">Python (Django)</span>
-            <span class="skill-tag">PHP (Laravel)</span>
-            <span class="skill-tag">JavaScript/TypeScript</span>
-            <span class="skill-tag">C/C++</span>
-          </div>
-        </div>
-        <div class="skill-category" data-aos="fade-up" data-aos-delay="150">
-          <h3><i class="fas fa-brain"></i> AI & LLMs</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">AI Agents</span>
-            <span class="skill-tag">LLM Integration</span>
-            <span class="skill-tag">RAG</span>
-            <span class="skill-tag">Model Context Protocol (MCP)</span>
-            <span class="skill-tag">OpenAI / Gemini / Claude APIs</span>
-            <span class="skill-tag">Prompt Engineering</span>
-          </div>
-        </div>
-        <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
-          <h3><i class="fas fa-plug"></i> PIM & Integrations</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">UnoPim & Akeneo</span>
-            <span class="skill-tag">REST APIs & Webhooks</span>
-            <span class="skill-tag">WooCommerce</span>
-            <span class="skill-tag">Bagisto / CS-Cart</span>
-            <span class="skill-tag">Odoo / Shopware</span>
-            <span class="skill-tag">Payment Gateways</span>
-          </div>
-        </div>
-        <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
-          <h3><i class="fas fa-robot"></i> Automation & Cloud</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">Zapier Platform App</span>
-            <span class="skill-tag">n8n Community Nodes</span>
-            <span class="skill-tag">Event-Driven / Queues</span>
-            <span class="skill-tag">AWS (EC2, S3)</span>
-            <span class="skill-tag">Docker / Linux</span>
-            <span class="skill-tag">Cloudflare R2 / Azure</span>
-          </div>
-        </div>
-        <div class="skill-category" data-aos="fade-up" data-aos-delay="400">
-          <h3><i class="fas fa-database"></i> Databases & Tools</h3>
-          <div class="skill-tags">
-            <span class="skill-tag">MySQL & PostgreSQL</span>
-            <span class="skill-tag">MongoDB & Elasticsearch</span>
-            <span class="skill-tag">Git/GitHub & Bitbucket</span>
-            <span class="skill-tag">Postman</span>
-            <span class="skill-tag">PHPUnit</span>
-          </div>
-        </div>
+<section id="architecture" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh"><span class="idx">02</span><h2>architecture</h2><span class="ln"></span></div>
+    <p class="sub">The UnoPim ecosystem I work on, as a live system map. Drag the nodes, click one to inspect it.</p>
+    <div class="gwrap rv">
+      <canvas id="gcv"></canvas>
+      <div class="gside">
+        <div class="grp" id="gg"></div>
+        <h3 id="gt"></h3>
+        <p id="gd"></p>
+        <div class="legend" id="lg"></div>
+        <div class="hint">drag &middot; hover &middot; click</div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Experience Section -->
-  <section id="experience" class="section">
-    <div class="container">
-      <h2 class="section-title" data-aos="fade-up">Experience</h2>
-      <div class="timeline">
-        <!-- Experience Item 0 (Current) -->
-        <div class="timeline-item" data-aos="fade-right">
-          <div class="timeline-content">
-            <span class="date">Jan 2026 - Present</span>
-            <h3>Software Engineer</h3>
-            <h4>Webkul</h4>
-            <p>Building AI-powered features, PIM architecture, and automation for Webkul's open-source UnoPim.</p>
-            <ul>
-              <li><strong>Open-source maintainer:</strong> Maintainer of <a href="https://github.com/unopim/unopim" target="_blank">UnoPim</a> (11k+ stars): 100+ merged pull requests and 100+ code reviews across core, AI agent, data transfer, and admin API, plus the Bagisto connector and n8n node repositories.</li>
-              <li><strong>AI:</strong> Build AI features in Python and Node.js, working with LLMs, RAG, and MCP.</li>
-              <li><strong>Automation:</strong> Maintain the official UnoPim Zapier integration and the n8n-nodes-unopim community node (custom n8n nodes built in Node.js).</li>
-              <li><strong>Cloud:</strong> Deploy applications on AWS and DigitalOcean with Docker; work with MySQL, Redis, and Elasticsearch.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Experience Item 1 -->
-        <div class="timeline-item" data-aos="fade-left">
-          <div class="timeline-content">
-            <span class="date">Jan 2025 - Dec 2025</span>
-            <h3>Associate Software Engineer</h3>
-            <h4>Webkul</h4>
-            <p>Customized and extended UnoPim and built connectors and integrations for e-commerce platforms.</p>
-            <ul>
-              <li><strong>UnoPim & PIM:</strong> Customized UnoPim for advanced product workflows, tier pricing, product history, and multichannel synchronization.</li>
-              <li><strong>Connectors:</strong> Built integrations between UnoPim and WooCommerce (WPML), Bagisto, CS-Cart, Shopware, Odoo, BigCommerce, Icecat, and XML feeds.</li>
-              <li><strong>Automation:</strong> Built the official <a href="https://zapier.com/apps/unopim/integrations" target="_blank">UnoPim Zapier integration</a> (Node.js Zapier Platform app + Laravel extension) and the n8n-nodes-unopim community node.</li>
-              <li><strong>Cloud Storage:</strong> Implemented DAM object-storage integrations with AWS S3, Azure Storage, and Cloudflare R2.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Experience Item 2 -->
-        <div class="timeline-item" data-aos="fade-right">
-          <div class="timeline-content">
-            <span class="date">Jun 2024 - Dec 2024</span>
-            <h3>Back End Developer</h3>
-            <h4>Alobha Technologies Pvt. Ltd</h4>
-            <p>Developed scalable e-commerce and HRMS SaaS platforms.</p>
-            <ul>
-              <li>Developed <strong>Styliv</strong>, a multi-vendor e-commerce platform with Razorpay payments and Shiprocket order fulfillment.</li>
-              <li>Designed and implemented a SaaS-based HRMS to automate payroll and multi-level leave approvals.</li>
-              <li>Deployed and maintained applications on AWS and DigitalOcean.</li>
-              <li>Implemented unit testing (PHPUnit) and integration testing for core features.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Experience Item 3 -->
-        <div class="timeline-item" data-aos="fade-left">
-          <div class="timeline-content">
-            <span class="date">Nov 2023 - May 2024</span>
-            <h3>Back End Developer</h3>
-            <h4>NDMEAA (A.A.P.S Ecommerce World Pvt Ltd)</h4>
-            <ul>
-              <li>Engineered the backend of <strong>Googly11</strong>, a fantasy cricket app, using PHP Laravel.</li>
-              <li>Integrated RapidAPI for real-time live match scores, player statistics, and team performance tracking.</li>
-              <li>Developed scalable REST APIs for team creation and live contests.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Experience Item 4 -->
-        <div class="timeline-item" data-aos="fade-right">
-          <div class="timeline-content">
-            <span class="date">Sep 2022 - Nov 2023</span>
-            <h3>Back End Developer</h3>
-            <h4>LOCGFX PRIVATE LIMITED</h4>
-            <ul>
-              <li>Developed REST APIs and admin dashboards with multi-login support for SaaS tools like <strong>Kidseau</strong>.</li>
-              <li>Collaborated on <strong>Ataraxis</strong>, a tele-health SaaS platform, implementing video calling and appointment booking.</li>
-              <li>Delivered digital solutions for the <strong>Seedtree</strong> project management module.</li>
-              <li>Debugged and resolved critical backend issues to optimize database queries and system stability.</li>
-            </ul>
-          </div>
-        </div>
+<section id="synclab" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh"><span class="idx">03</span><h2>sync-lab</h2><span class="ln"></span></div>
+    <p class="sub">Edit a product in a mini UnoPim and watch the change fan out to every connected channel through a queue, with retries. <em>simulation: runs in your browser, no real API calls</em></p>
+    <div class="lab rv">
+      <div class="card ed">
+        <div class="eh">UnoPim &middot; Product <small>SKU UNO-1042</small></div>
+        <label>Name<input id="pn" value="Trail Runner Shoes" maxlength="40"></label>
+        <label>Price (USD)<input id="pp" type="number" value="89" min="0" step="1"></label>
+        <label>Stock<input id="pk" type="number" value="120" min="0" step="1"></label>
+        <label>Status<select id="ps"><option>enabled</option><option>disabled</option></select></label>
+        <label class="chk"><input type="checkbox" id="chaos"> chaos mode: one channel fails, queue retries</label>
+        <button class="btn pri" id="psave">Save &amp; sync &#9656;</button>
+      </div>
+      <div class="card pay">
+        <div class="ph"><span>event payload</span><b id="evid">draft</b></div>
+        <pre id="pre"></pre>
+        <div class="log" id="log"><span class="t">waiting for a save event...</span></div>
+      </div>
+      <div class="card chs">
+        <div class="chh"><span>delivery queue</span><span id="qs">idle</span></div>
+        <div id="chl"></div>
       </div>
     </div>
-  </section>
-  <!-- Projects Section -->
-  <section id="projects" class="section">
-    <div class="container">
-      <h2 class="section-title" data-aos="fade-up">Featured Projects</h2>
-      <div class="projects-grid">
-        <div class="project-card" data-aos="fade-up" data-aos-delay="50">
-          <div class="project-content">
-            <h3>UnoPim AI Agent</h3>
-            <p>Working on the AI agent features of UnoPim as a core maintainer: AI features in Python and Node.js that bring LLMs, RAG, and MCP into product information management.</p>
-            <div class="project-tags">
-              <span>Python</span>
-              <span>Node.js</span>
-              <span>LLMs</span>
-              <span>MCP</span>
-            </div>
-            <a href="https://github.com/unopim/unopim" target="_blank" class="btn btn-sm">View Source</a>
-          </div>
-        </div>
+  </div>
+</section>
 
-        <div class="project-card" data-aos="fade-up" data-aos-delay="75">
-          <div class="project-content">
-            <h3>UnoPim Zapier Integration</h3>
-            <p>Built the official UnoPim app on Zapier: the Node.js Zapier Platform app and the Laravel/PHP extension, with REST Hook triggers, product actions, and queue-based processing. Connects UnoPim with 9,000+ apps without code.</p>
-            <div class="project-tags">
-              <span>Zapier Platform</span>
-              <span>Node.js</span>
-              <span>Laravel</span>
-            </div>
-            <a href="https://zapier.com/apps/unopim/integrations" target="_blank" class="btn btn-sm">View Live App</a>
-          </div>
-        </div>
+<section id="agent" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh"><span class="idx">04</span><h2>ask-my-resume</h2><span class="ln"></span></div>
+    <p class="sub">A tiny MCP-style agent that answers only from my resume, and shows the tool calls it makes. <em>demo: no LLM, runs in your browser</em></p>
+    <div class="card agent rv">
+      <div class="ahd"><span>agent://dripar-resume &nbsp;<b>&bull; online</b></span><span>tools: get_current_role &middot; list_integrations &middot; get_oss_stats &middot; +8</span></div>
+      <div class="amsg" id="amsg"></div>
+      <div class="achips" id="achips"></div>
+      <form id="aform"><span>&gt;</span><input id="ainp" placeholder="Ask anything about Dripar's work..." autocomplete="off" aria-label="Ask the resume agent"><button type="submit">ask</button></form>
+    </div>
+  </div>
+</section>
 
-        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
-          <div class="project-content">
-            <h3>UnoPim n8n Community Node</h3>
-            <p>Built and maintain the n8n-nodes-unopim package, connecting UnoPim catalog operations and events with n8n workflows through REST APIs and webhooks.</p>
-            <div class="project-tags">
-              <span>Node.js</span>
-              <span>n8n</span>
-              <span>Webhooks</span>
-            </div>
-            <a href="https://github.com/unopim/n8n-nodes-unopim" target="_blank" class="btn btn-sm">View Source</a>
-          </div>
-        </div>
-
-        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
-          <div class="project-content">
-            <h3>UnoPim & Bagisto Connectors</h3>
-            <p>Engineered core REST API developments and integrations bridging Bagisto with UnoPim. Specialized in centralizing multichannel product data securely.</p>
-            <div class="project-tags">
-              <span>Laravel</span>
-              <span>REST APIs</span>
-              <span>Data Sync</span>
-            </div>
-            <a href="https://github.com/unopim/unopim" target="_blank" class="btn btn-sm">View Source</a>
-          </div>
-        </div>
-
-        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
-          <div class="project-content">
-            <h3>Styliv (E-commerce)</h3>
-            <p>A robust multi-vendor e-commerce platform with wallet system, rewards, and advanced order management. Integrated Razorpay and Shiprocket.</p>
-            <div class="project-tags">
-              <span>PHP/Laravel</span>
-              <span>Razorpay</span>
-              <span>Shiprocket</span>
-            </div>
-            <a href="https://styliv.in" target="_blank" class="btn btn-sm">View Live</a>
-          </div>
-        </div>
-
-        <div class="project-card" data-aos="fade-up" data-aos-delay="300">
-          <div class="project-content">
-            <h3>Googly11 (Fantasy App)</h3>
-            <p>Backend for a fantasy cricket app built in PHP Laravel. Users create teams, join contests, and track live match scores via RapidAPI.</p>
-            <div class="project-tags">
-              <span>Laravel</span>
-              <span>API Integration</span>
-              <span>REST APIs</span>
-            </div>
-            <a href="https://googly11.in/" target="_blank" class="btn btn-sm">View Live</a>
-          </div>
-        </div>
-
-        <div class="project-card" data-aos="fade-up" data-aos-delay="400">
-          <div class="project-content">
-            <h3>Symmetry (Computer Vision)</h3>
-            <p>Developed a computer-vision application to automatically detect lines of symmetry in complex images utilizing mathematical visual data analysis.</p>
-            <div class="project-tags">
-              <span>Python</span>
-              <span>OpenCV</span>
-            </div>
-          </div>
-        </div>
+<section id="sku" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh"><span class="idx">05</span><h2>dripar-as-a-sku</h2><span class="ln"></span></div>
+    <p class="sub">What if a developer was managed like a product in a PIM? This page treats me as one record: switch the locale, pick a channel, export it. <em>a joke that happens to work</em></p>
+    <div class="sku rv">
+      <div class="card pdp">
+        <div class="pdh"><div><span class="skuid">SKU DRP-001 &middot; family: software_engineer</span><b>Dripar Gupta</b></div><span class="en">enabled</span></div>
+        <div class="comp"><span>completeness</span><div class="cbar"><i id="cbar"></i></div><b id="cpct">0%</b></div>
+        <div class="locs" id="locs"></div>
+        <div class="attrs" id="attrs"></div>
+        <div class="buy"><a class="btn pri" id="hire" href="#">Add to cart: hire this SKU</a><small id="pstock"></small></div>
+      </div>
+      <div class="card exp">
+        <div class="chtabs" id="chtabs"></div>
+        <div class="exh"><span id="exinfo"></span><span><button class="mini" id="excopy">copy</button><button class="mini" id="exdl">download</button></span></div>
+        <pre id="exout"></pre>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="section">
-    <div class="container">
-      <h2 class="section-title" data-aos="fade-up">Contact Me</h2>
-      <div class="contact-content" data-aos="zoom-in">
-        <form id="contact-form" action="https://formspree.io/f/mbdpjdqy" method="POST">
-          <div class="form-group">
-            <input type="text" name="name" placeholder="Name" required>
-          </div>
-          <div class="form-group">
-            <input type="email" name="email" placeholder="Email" required>
-          </div>
-          <div class="form-group">
-            <textarea name="message" placeholder="Message" required rows="5"></textarea>
-          </div>
-          <button type="submit" id="contact-form-button" class="btn">Send Message</button>
-          <p id="contact-form-status"
-            style="margin-top: 15px; text-align: center; color: var(--secondary-color); font-weight: bold;"></p>
-        </form>
-      </div>
+<section id="stack" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh"><span class="idx">06</span><h2>stack</h2><span class="ln"></span></div>
+    <p class="sub">Everything I ship with, as a manifest.</p>
+    <div class="code rv" id="manifest"></div>
+  </div>
+</section>
+
+<section id="experience" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh"><span class="idx">07</span><h2>git log --career</h2><span class="ln"></span></div>
+    <p class="sub">Five stops, newest first.</p>
+    <div class="glog">
+      <div class="cm-wrap head rv"><div class="card cm">
+        <div class="meta"><span class="hash">commit 9c1e4fa</span> <span class="ref">(<b>HEAD -&gt; main</b>)</span><br>Date: Jan 2026 - Present</div>
+        <h3>Software Engineer</h3><div class="co">@ Webkul</div>
+        <p style="color:var(--mut);font-size:.9rem;margin-bottom:12px">Building AI-powered features, PIM architecture, and automation for Webkul's open-source UnoPim.</p>
+        <ul>
+          <li><b>Open-source maintainer:</b> UnoPim (11k+ stars): 100+ merged pull requests and 100+ code reviews across core, AI agent, data transfer, and admin API, plus the Bagisto connector and n8n node repositories.</li>
+          <li><b>AI:</b> Build AI features in Python and Node.js, working with LLMs, RAG, and MCP.</li>
+          <li><b>Automation:</b> Maintain the official UnoPim Zapier integration and the n8n-nodes-unopim community node (custom n8n nodes built in Node.js).</li>
+          <li><b>Cloud:</b> Deploy applications on AWS and DigitalOcean with Docker; work with MySQL, Redis, and Elasticsearch.</li>
+        </ul></div></div>
+
+      <div class="cm-wrap rv"><div class="card cm">
+        <div class="meta"><span class="hash">commit 4be72d0</span><br>Date: Jan 2025 - Dec 2025</div>
+        <h3>Associate Software Engineer</h3><div class="co">@ Webkul</div>
+        <p style="color:var(--mut);font-size:.9rem;margin-bottom:12px">Customized and extended UnoPim and built connectors and integrations for e-commerce platforms.</p>
+        <ul>
+          <li><b>UnoPim &amp; PIM:</b> Customized UnoPim for advanced product workflows, tier pricing, product history, and multichannel synchronization.</li>
+          <li><b>Connectors:</b> Built integrations between UnoPim and WooCommerce (WPML), Bagisto, CS-Cart, Shopware, Odoo, BigCommerce, Icecat, and XML feeds.</li>
+          <li><b>Automation:</b> Built the official UnoPim Zapier integration (Node.js Zapier Platform app + Laravel extension) and the n8n-nodes-unopim community node.</li>
+          <li><b>Cloud Storage:</b> Implemented DAM object-storage integrations with AWS S3, Azure Storage, and Cloudflare R2.</li>
+        </ul></div></div>
+
+      <div class="cm-wrap rv"><div class="card cm">
+        <div class="meta"><span class="hash">commit a17c9e3</span><br>Date: Jun 2024 - Dec 2024</div>
+        <h3>Back End Developer</h3><div class="co">@ Alobha Technologies Pvt. Ltd</div>
+        <p style="color:var(--mut);font-size:.9rem;margin-bottom:12px">Developed scalable e-commerce and HRMS SaaS platforms.</p>
+        <ul>
+          <li>Developed <b>Styliv</b>, a multi-vendor e-commerce platform with Razorpay payments and Shiprocket order fulfillment.</li>
+          <li>Designed and implemented a SaaS-based HRMS to automate payroll and multi-level leave approvals.</li>
+          <li>Deployed and maintained applications on AWS and DigitalOcean.</li>
+          <li>Implemented unit testing (PHPUnit) and integration testing for core features.</li>
+        </ul></div></div>
+
+      <div class="cm-wrap rv"><div class="card cm">
+        <div class="meta"><span class="hash">commit 71d0b5a</span><br>Date: Nov 2023 - May 2024</div>
+        <h3>Back End Developer</h3><div class="co">@ NDMEAA (A.A.P.S Ecommerce World Pvt Ltd)</div>
+        <ul>
+          <li>Engineered the backend of <b>Googly11</b>, a fantasy cricket app, using PHP Laravel.</li>
+          <li>Integrated RapidAPI for real-time live match scores, player statistics, and team performance tracking.</li>
+          <li>Developed scalable REST APIs for team creation and live contests.</li>
+        </ul></div></div>
+
+      <div class="cm-wrap rv"><div class="card cm">
+        <div class="meta"><span class="hash">commit e30f8c1</span> <span class="ref">(<b>initial</b>)</span><br>Date: Sep 2022 - Nov 2023</div>
+        <h3>Back End Developer</h3><div class="co">@ LOCGFX PRIVATE LIMITED</div>
+        <ul>
+          <li>Developed REST APIs and admin dashboards with multi-login support for SaaS tools like Kidseau.</li>
+          <li>Collaborated on <b>Ataraxis</b>, a tele-health SaaS platform, implementing video calling and appointment booking.</li>
+          <li>Delivered digital solutions for the Seedtree project management module.</li>
+          <li>Debugged and resolved critical backend issues to optimize database queries and system stability.</li>
+        </ul></div></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Footer -->
-  <footer>
-    <p>&copy; <span id="year"></span> Dripar Gupta. All rights reserved.</p>
-    <div class="footer-socials">
-      <a href="https://linkedin.com/in/dripar" target="_blank"><i class="fab fa-linkedin"></i></a>
-      <a href="mailto:gd875665@gmail.com"><i class="fas fa-envelope"></i></a>
+<section id="projects" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh"><span class="idx">08</span><h2>projects</h2><span class="ln"></span></div>
+    <p class="sub">Open-source, automation, and production products.</p>
+    <div class="pgrid">
+      <div class="pj big rv"><div class="win" style="position:relative"><span class="badge">CORE MAINTAINER</span>
+        <div class="wb"><i></i><i></i><i></i><span>~/unopim/ai-agent</span></div>
+        <div class="bd"><h3><em>&gt;</em> UnoPim AI Agent</h3>
+        <p>Working on the AI agent features of UnoPim as a core maintainer: AI features in Python and Node.js that bring LLMs, RAG, and MCP into product information management.</p>
+        <div class="tg"><span>Python</span><span>Node.js</span><span>LLMs</span><span>MCP</span></div>
+        <a class="go" href="https://github.com/unopim/unopim" target="_blank" rel="noopener">$ open source &#8599;</a></div></div></div>
+
+      <div class="pj rv"><div class="win">
+        <div class="wb"><i></i><i></i><i></i><span>~/unopim/zapier-integration</span></div>
+        <div class="bd"><h3><em>&gt;</em> UnoPim Zapier Integration</h3>
+        <p>Built the official UnoPim app on Zapier: the Node.js Zapier Platform app and the Laravel/PHP extension, with REST Hook triggers, product actions, and queue-based processing. Connects UnoPim with 9,000+ apps without code.</p>
+        <div class="tg"><span>Zapier Platform</span><span>Node.js</span><span>Laravel</span></div>
+        <a class="go" href="https://zapier.com/apps/unopim/integrations" target="_blank" rel="noopener">$ open live app &#8599;</a></div></div></div>
+
+      <div class="pj rv"><div class="win">
+        <div class="wb"><i></i><i></i><i></i><span>~/unopim/n8n-nodes-unopim</span></div>
+        <div class="bd"><h3><em>&gt;</em> UnoPim n8n Community Node</h3>
+        <p>Built and maintain the n8n-nodes-unopim package, connecting UnoPim catalog operations and events with n8n workflows through REST APIs and webhooks.</p>
+        <div class="tg"><span>Node.js</span><span>n8n</span><span>Webhooks</span></div>
+        <a class="go" href="https://github.com/unopim/n8n-nodes-unopim" target="_blank" rel="noopener">$ open source &#8599;</a></div></div></div>
+
+      <div class="pj rv"><div class="win">
+        <div class="wb"><i></i><i></i><i></i><span>~/unopim/bagisto-connector</span></div>
+        <div class="bd"><h3><em>&gt;</em> UnoPim &amp; Bagisto Connectors</h3>
+        <p>Engineered core REST API developments and integrations bridging Bagisto with UnoPim. Specialized in centralizing multichannel product data securely.</p>
+        <div class="tg"><span>Laravel</span><span>REST APIs</span><span>Data Sync</span></div>
+        <a class="go" href="https://github.com/unopim/bagisto-connector" target="_blank" rel="noopener">$ open source &#8599;</a></div></div></div>
+
+      <div class="pj rv"><div class="win">
+        <div class="wb"><i></i><i></i><i></i><span>~/prod/styliv</span></div>
+        <div class="bd"><h3><em>&gt;</em> Styliv (E-commerce)</h3>
+        <p>A robust multi-vendor e-commerce platform with wallet system, rewards, and advanced order management. Integrated Razorpay and Shiprocket.</p>
+        <div class="tg"><span>PHP/Laravel</span><span>Razorpay</span><span>Shiprocket</span></div>
+        <a class="go" href="https://styliv.in/" target="_blank" rel="noopener">$ open live &#8599;</a></div></div></div>
+
+      <div class="pj rv"><div class="win">
+        <div class="wb"><i></i><i></i><i></i><span>~/prod/googly11</span></div>
+        <div class="bd"><h3><em>&gt;</em> Googly11 (Fantasy App)</h3>
+        <p>Backend for a fantasy cricket app built in PHP Laravel. Users create teams, join contests, and track live match scores via RapidAPI.</p>
+        <div class="tg"><span>Laravel</span><span>API Integration</span><span>REST APIs</span></div>
+        <a class="go" href="https://googly11.in/" target="_blank" rel="noopener">$ open live &#8599;</a></div></div></div>
+
+      <div class="pj rv"><div class="win">
+        <div class="wb"><i></i><i></i><i></i><span>~/lab/symmetry</span></div>
+        <div class="bd"><h3><em>&gt;</em> Symmetry (Computer Vision)</h3>
+        <p>Developed a computer-vision application to automatically detect lines of symmetry in complex images utilizing mathematical visual data analysis.</p>
+        <div class="tg"><span>Python</span><span>OpenCV</span></div></div></div></div>
     </div>
-  </footer>
+  </div>
+</section>
 
-  <!-- AOS Animation -->
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script>
-    AOS.init({
-      duration: 1000,
-      once: true
-    });
-  </script>
-  <script src="assets/js/main.js"></script>
-  <script>
-    var form = document.getElementById("contact-form");
 
-    async function handleSubmit(event) {
-      event.preventDefault();
-      var status = document.getElementById("contact-form-status");
-      var data = new FormData(event.target);
-      var btn = document.getElementById("contact-form-button");
 
-      btn.innerHTML = "Sending...";
-      btn.disabled = true;
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh"><span class="idx">09</span><h2>contact</h2><span class="ln"></span></div>
+    <div class="card ct rv">
+      <div class="cmd">$ ./contact.sh <span>--open-to-work-together</span></div>
+      <div class="crow"><span class="k">email</span><a class="v" href="mailto:gd875665@gmail.com">gd875665@gmail.com</a><button data-copy="gd875665@gmail.com">copy</button></div>
+      <div class="crow"><span class="k">phone</span><a class="v" href="tel:+918756653868">+91 8756653868</a><button data-copy="+918756653868">copy</button></div>
+      <div class="crow"><span class="k">whatsapp</span><a class="v" href="https://wa.me/+918756653868?text=Hi" target="_blank" rel="noopener">wa.me/918756653868</a></div>
+      <div class="crow"><span class="k">linkedin</span><a class="v" href="https://linkedin.com/in/dripar" target="_blank" rel="noopener">linkedin.com/in/dripar</a></div>
+      <div class="crow"><span class="k">github</span><a class="v" href="https://github.com/Dripar" target="_blank" rel="noopener">github.com/Dripar</a></div>
+      <div class="crow"><span class="k">github (work)</span><a class="v" href="https://github.com/dripar-webkul" target="_blank" rel="noopener">github.com/dripar-webkul</a></div>
+    </div>
+  </div>
+</section>
 
-      fetch(event.target.action, {
-        method: form.method,
-        body: data,
-        headers: {
-          'Accept': 'application/json'
-        }
-      }).then(response => {
-        btn.innerHTML = "Send Message";
-        btn.disabled = false;
-        if (response.ok) {
-          status.innerHTML = "Thanks for your submission! I'll get back to you soon.";
-          status.style.color = "green";
-          form.reset()
-        } else {
-          response.json().then(data => {
-            if (Object.hasOwn(data, 'errors')) {
-              status.innerHTML = data["errors"].map(error => error["message"]).join(", ")
-            } else {
-              status.innerHTML = "Oops! There was a problem submitting your form"
-            }
-            status.style.color = "red";
-          })
-        }
-      }).catch(error => {
-        btn.innerHTML = "Send Message";
-        btn.disabled = false;
-        status.style.color = "red";
-        status.innerHTML = "Oops! There was a problem submitting your form"
-      });
+<footer><div class="wrap"><span>&copy; 2026 Dripar Gupta. All rights reserved.</span><span id="clock2"></span></div></footer>
+
+<div id="pal"><div class="pbox"><input id="pin" placeholder="Type a command... (sections, themes, links)" autocomplete="off"><div class="pl" id="plist"></div><div class="pf">&uarr;&darr; navigate &nbsp; Enter select &nbsp; Esc close</div></div></div>
+
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function ts(){var d=new Date();return d.toLocaleTimeString('en-GB',{hour12:false})+'.'+String(d.getMilliseconds()).padStart(3,'0')}
+
+/* ---------- themes ---------- */
+var THEMES={
+  ember:['#ff7a3d','#4fe3d0','dark'],aurora:['#2dffb2','#4cc9f0','dark'],ocean:['#4aa8ff','#22e1d0','dark'],orchid:['#d77bff','#ff8bd0','dark'],
+  paper:['#d9480f','#0b7a75','light'],sky:['#1c64f2','#0a8f86','light'],blush:['#c2255c','#7048e8','light'],mint:['#0b7a4b','#1c64f2','light']};
+var C={};
+function readC(){var s=getComputedStyle(document.documentElement);['g','gr','cy','am','pk','vi','tx','mut','panel','line2'].forEach(function(k){C[k]=s.getPropertyValue('--'+k).trim()})}
+function curMode(){return document.documentElement.getAttribute('data-mode')||'dark'}
+function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function buildSw(){
+  var sw=$('#sw'),cur=document.documentElement.getAttribute('data-theme');sw.innerHTML='';
+  Object.keys(THEMES).filter(function(k){return THEMES[k][2]===curMode()}).forEach(function(k){
+    var b=document.createElement('button');b.dataset.t=k;b.title=k;b.setAttribute('aria-label','theme '+k);
+    b.style.background='linear-gradient(135deg,'+THEMES[k][0]+' 50%,'+THEMES[k][1]+' 50%)';
+    if(k===cur)b.className='on';b.onclick=function(){setTheme(k)};sw.appendChild(b)});
+  $('#mode').innerHTML=curMode()==='dark'?'&#9728; light':'&#9790; dark'}
+function setTheme(n){
+  if(!THEMES[n])return false;
+  var d=document.documentElement;d.setAttribute('data-theme',n);d.setAttribute('data-mode',THEMES[n][2]);
+  lsSet('dg-theme',n);lsSet('dg-'+THEMES[n][2],n);
+  readC();buildSw();document.dispatchEvent(new Event('themechange'));return true}
+function toggleMode(){var m=curMode()==='dark'?'light':'dark';setTheme(lsGet('dg-'+m)||(m==='light'?'paper':'ember'))}
+$('#mode').onclick=toggleMode;
+readC();buildSw();
+
+/* ---------- boot ---------- */
+(function(){
+  if(reduce)return;
+  try{if(sessionStorage.getItem('dg-boot'))return;sessionStorage.setItem('dg-boot','1')}catch(e){}
+  var b=document.createElement('div');b.id='boot';
+  b.innerHTML='<pre id="bl"></pre><div class="skip">click or press any key to skip</div>';
+  document.body.appendChild(b);
+  var L=['DRIPAR-OS 5.0  (noida / ist)','[ OK ] mount /home/dripar','[ OK ] start unopim-core.service','[ OK ] load ai-agent  (llm, rag, mcp)','[ OK ] link zapier, n8n, bagisto, woocommerce, shopware, odoo','[ OK ] attach dam storage: s3, azure, r2','[ OK ] start sync-queue, resume-agent','[ OK ] portfolio ready'];
+  var i=0,pre=$('#bl'),done=false,t;
+  function end(){if(done)return;done=true;clearTimeout(t);b.classList.add('out');setTimeout(function(){b.remove()},600);startHero()}
+  (function step(){if(done)return;if(i<L.length){pre.textContent+=L[i++]+'\n';t=setTimeout(step,150)}else{t=setTimeout(end,300)}})();
+  b.addEventListener('click',end);addEventListener('keydown',end,{once:true});
+  window.__bootActive=true;
+})();
+
+/* ---------- nav / progress / clock / glow ---------- */
+var links=$('#links');
+$('#menu').onclick=function(){links.classList.toggle('open')};
+links.addEventListener('click',function(e){if(e.target.closest('a'))links.classList.remove('open')});
+addEventListener('scroll',function(){var h=document.documentElement;$('#prog').style.width=(scrollY/(h.scrollHeight-innerHeight)*100)+'%'},{passive:true});
+function tick(){var t=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Kolkata'});$('#clock').textContent='IST '+t;$('#clock2').textContent='noida / IST '+t}
+tick();setInterval(tick,1000);
+if(matchMedia('(pointer:fine)').matches){var gl=$('#glow');addEventListener('pointermove',function(e){gl.style.opacity=1;gl.style.left=e.clientX+'px';gl.style.top=e.clientY+'px'},{passive:true})}
+
+/* ---------- reveal + counters ---------- */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(!e.isIntersecting)return;e.target.classList.add('in');
+  $$('[data-n]',e.target).forEach(function(b){var n=+b.dataset.n,s=b.dataset.s||'',t0=null;
+    (function f(t){t0=t0||t;var p=Math.min((t-t0)/1300,1);b.textContent=Math.round(n*(1-Math.pow(1-p,3)))+(p===1?s:'');if(p<1)requestAnimationFrame(f)})(performance.now())});
+  io.unobserve(e.target)})},{threshold:.1});
+$$('.rv').forEach(function(x){io.observe(x)});
+
+/* tilt */
+if(matchMedia('(pointer:fine)').matches&&!reduce){$$('.pj').forEach(function(c){
+  var w=$('.win',c);
+  c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;w.style.setProperty('--ry',(x*7)+'deg');w.style.setProperty('--rx',(-y*7)+'deg')});
+  c.addEventListener('pointerleave',function(){w.style.setProperty('--ry','0deg');w.style.setProperty('--rx','0deg')})})}
+/* copy */
+function copy(t,b){try{navigator.clipboard.writeText(t)}catch(e){}if(b){var o=b.textContent;b.textContent='copied';setTimeout(function(){b.textContent=o},1200)}}
+$$('[data-copy]').forEach(function(b){b.onclick=function(){copy(b.dataset.copy,b)}});
+
+/* scramble */
+function scramble(el,final){
+  if(reduce){el.textContent=final;return}
+  var ch='01<>/\\{}[]#$%&*+=?',t0=performance.now(),D=900;
+  (function f(t){var p=Math.min((t-t0)/D,1),o='';
+    for(var i=0;i<final.length;i++){o+=(i<final.length*p)?final[i]:ch[Math.floor(Math.random()*ch.length)]}
+    el.textContent=o;if(p<1)requestAnimationFrame(f);else el.textContent=final})(t0)}
+['n1','n2'].forEach(function(id){var e=document.getElementById(id),f=e.textContent;e.addEventListener('mouseenter',function(){scramble(e,f)})});
+
+/* ---------- hero start ---------- */
+var heroStarted=false;
+function startHero(){
+  if(heroStarted)return;heroStarted=true;
+  scramble($('#n1'),'DRIPAR');scramble($('#n2'),'GUPTA');
+  var roles=['python developer','node.js engineer','ai agents builder','php / laravel backend','open-source maintainer'],el=$('#role'),ri=0,ci=0,del=false;
+  (function type(){var w=roles[ri];el.textContent=w.slice(0,ci);
+    if(!del&&ci<w.length){ci++;setTimeout(type,65)}else if(!del){del=true;setTimeout(type,1500)}
+    else if(ci>0){ci--;setTimeout(type,30)}else{del=false;ri=(ri+1)%roles.length;setTimeout(type,280)}})();
+  demo();
+}
+if(!window.__bootActive)startHero();
+
+/* ---------- terminal ---------- */
+var out=$('#tout'),inp=$('#tin'),hist=[],hi=0,userTouched=false;
+function pr(h,c){var d=document.createElement('div');d.className='ln '+(c||'');d.innerHTML=h;out.appendChild(d);out.scrollTop=out.scrollHeight}
+var P='<span class="p">dripar@portfolio:~$</span> ';
+var A=function(u,t){return '<a href="'+u+'" target="_blank" rel="noopener">'+(t||u)+'</a>'};
+var FILES=['about.txt','skills.json','projects/','experience.log','resume.pdf','contact.sh'];
+var CMD={
+  help:function(){return '<span class="h">available commands</span>\n'+
+   '  <span class="a">whoami</span>      who am i\n  <span class="a">neofetch</span>    system summary\n  <span class="a">about</span>       short bio\n  <span class="a">skills</span>      tech stack\n  <span class="a">experience</span>  career log\n  <span class="a">projects</span>    things i built\n  <span class="a">contact</span>     reach me\n  <span class="a">theme</span>       light | dark | ember | ocean | paper ...\n  <span class="a">ls / cat</span>    browse files\n  <span class="a">github</span>      open github\n  <span class="a">resume</span>      open resume\n  <span class="a">clear</span>       clear screen\n<span class="m">tip: Tab autocompletes, arrow-up repeats, Ctrl+K opens the palette</span>'},
+  whoami:function(){return '<span class="h">Dripar Gupta</span>\nSoftware Engineer @ Webkul, Noida\nUnoPim open-source maintainer (11k+ stars)\nPython / Node.js / PHP-Laravel / AI Agents'},
+  about:function(){return 'Backend + automation + AI. 4+ years building APIs, PIM connectors\nand integrations. Now shipping LLM / RAG / MCP features in UnoPim.\n<span class="m">100+ merged PRs, 100+ code reviews. Official Zapier app and n8n node author.</span>'},
+  skills:function(){return '<span class="h">languages</span>   Node.js, Python (Django), PHP (Laravel), JS/TS, C/C++\n<span class="h">ai</span>          AI Agents, LLM Integration, RAG, MCP, OpenAI/Gemini/Claude APIs\n<span class="h">pim</span>         UnoPim, Akeneo, REST APIs, Webhooks, WooCommerce, Bagisto, Odoo, Shopware\n<span class="h">automation</span>  Zapier Platform, n8n nodes, queues, AWS, Docker, Cloudflare R2, Azure\n<span class="h">data</span>        MySQL, PostgreSQL, MongoDB, Elasticsearch, Redis'},
+  experience:function(){return '<span class="a">2026-now </span> Software Engineer            Webkul\n<span class="a">2025     </span> Associate Software Engineer  Webkul\n<span class="a">2024     </span> Back End Developer           Alobha Technologies\n<span class="a">2023-24  </span> Back End Developer           NDMEAA\n<span class="a">2022-23  </span> Back End Developer           LOCGFX\n<span class="m">scroll to "git log --career" for details</span>'},
+  projects:function(){return '<span class="a">1</span> UnoPim AI Agent            '+A('https://github.com/unopim/unopim','source')+'\n<span class="a">2</span> UnoPim Zapier Integration   '+A('https://zapier.com/apps/unopim/integrations','live')+'\n<span class="a">3</span> UnoPim n8n Community Node   '+A('https://github.com/unopim/n8n-nodes-unopim','source')+'\n<span class="a">4</span> UnoPim &amp; Bagisto Connectors   '+A('https://github.com/unopim/unopim','source')+'\n<span class="a">5</span> Styliv                      '+A('https://styliv.in/','live')+'\n<span class="a">6</span> Googly11                    '+A('https://googly11.in/','live')+'\n<span class="a">7</span> Symmetry (OpenCV)'},
+  contact:function(){return 'email     '+A('mailto:gd875665@gmail.com','gd875665@gmail.com')+'\nlinkedin  '+A('https://linkedin.com/in/dripar','linkedin.com/in/dripar')+'\ngithub    '+A('https://github.com/Dripar','github.com/Dripar')+'\nwhatsapp  '+A('https://wa.me/+918756653868?text=Hi','+91 8756653868')},
+  github:function(){setTimeout(function(){window.open('https://github.com/Dripar','_blank')},200);return 'opening github.com/Dripar ...'},
+  resume:function(){setTimeout(function(){location.href='resume.html'},300);return 'opening resume ...'},
+  theme:function(a){var n=(a[0]||'').toLowerCase();
+    if(!n)return 'themes: '+Object.keys(THEMES).map(function(k){return '<span class="a">'+k+'</span>'}).join('  ')+'\nmodes:  <span class="a">light</span>  <span class="a">dark</span>\nusage: theme &lt;name&gt;';
+    if(n==='light'||n==='dark'){if(curMode()!==n)toggleMode();return 'mode set to <span class="a">'+n+'</span>'}
+    return setTheme(n)?'theme set to <span class="a">'+esc(n)+'</span>':'unknown theme: '+esc(n)},
+  ls:function(){return FILES.map(function(f){return f.slice(-1)=='/'?'<span class="h">'+f+'</span>':f}).join('   ')},
+  cat:function(a){
+    var f=(a[0]||'').replace(/\/$/,'');
+    if(!f)return 'usage: cat &lt;file&gt;';
+    if(f=='about.txt')return CMD.about();if(f=='skills.json')return CMD.skills();if(f=='projects')return CMD.projects();
+    if(f=='experience.log')return CMD.experience();if(f=='contact.sh')return CMD.contact();if(f=='resume.pdf')return CMD.resume();
+    return 'cat: '+esc(f)+': No such file or directory'},
+  neofetch:function(){return '<div class="nf"><pre>  ____   ____\n |  _ \\ / ___|\n | | | | |  _\n | |_| | |_| |\n |____/ \\____|</pre><div><span class="h">dripar</span>@<span class="h">portfolio</span>\n-----------------\n<span class="a">role</span>      Software Engineer\n<span class="a">company</span>   Webkul\n<span class="a">location</span>  Noida, India\n<span class="a">stack</span>     Python, Node.js, Laravel\n<span class="a">focus</span>     AI Agents, MCP, RAG\n<span class="a">oss</span>       UnoPim maintainer (11k+ stars)\n<span class="a">uptime</span>    4+ years</div></div>'},
+  date:function(){return new Date().toString()},
+  echo:function(a){return esc(a.join(' '))},
+  sudo:function(a){var s=a.join(' ');if(/hire/.test(s))return '<span class="p">[sudo] permission granted.</span>\nGreat choice. Send the offer: '+A('mailto:gd875665@gmail.com','gd875665@gmail.com');return 'dripar is not in the sudoers file. This incident will be reported. (just kidding)'},
+  clear:function(){out.innerHTML='';return null},
+  exit:function(){return 'there is no escape. try: contact'}
+};
+CMD.hire=function(){return CMD.sudo(['hire'])};
+var NAMES=Object.keys(CMD);
+function run(raw){
+  var line=raw.trim();pr(P+esc(raw));
+  if(!line)return;
+  hist.push(line);hi=hist.length;
+  var p=line.split(/\s+/),c=p[0].toLowerCase(),r;
+  if(CMD[c]){r=CMD[c](p.slice(1));if(r!==null&&r!==undefined)pr(r)}
+  else pr('command not found: '+esc(c)+'. type <span class="a">help</span>','m');
+}
+inp.addEventListener('keydown',function(e){
+  userTouched=true;
+  if(e.key==='Enter'){var v=inp.value;inp.value='';run(v)}
+  else if(e.key==='ArrowUp'){if(hi>0){hi--;inp.value=hist[hi]||''}e.preventDefault()}
+  else if(e.key==='ArrowDown'){if(hi<hist.length){hi++;inp.value=hist[hi]||''}e.preventDefault()}
+  else if(e.key==='Tab'){e.preventDefault();var v=inp.value.trim().toLowerCase();if(v){var m=NAMES.filter(function(n){return n.indexOf(v)===0});if(m.length==1)inp.value=m[0];else if(m.length>1)pr(P+esc(v)+'\n'+m.join('   '),'m')}}
+  else if(e.key==='l'&&e.ctrlKey){e.preventDefault();CMD.clear()}
+});
+$('#term').addEventListener('click',function(e){if(!e.target.closest('a,button')){userTouched=true;inp.focus({preventScroll:true})}});
+['help','whoami','neofetch','skills','projects','contact'].forEach(function(c){
+  var b=document.createElement('button');b.textContent=c;b.onclick=function(){userTouched=true;run(c)};$('#chips').appendChild(b)});
+function demo(){
+  var cmds=['whoami','neofetch'],k=0;
+  (function next(){
+    if(userTouched||k>=cmds.length){if(!userTouched)pr('<span class="m">type "help" to see what else this terminal can do. try: theme light</span>');return}
+    var c=cmds[k++],i=0;
+    (function typ(){if(userTouched){inp.value='';return}
+      if(i<c.length){inp.value+=c[i++];setTimeout(typ,reduce?0:75)}
+      else{setTimeout(function(){if(userTouched){inp.value='';return}inp.value='';run(c);setTimeout(next,700)},250)}})();
+  })();
+}
+
+/* ---------- hero background network ---------- */
+(function(){
+  var cv=$('#bg'),x=cv.getContext('2d'),W,H,pts=[],m={x:-999,y:-999},vis=true,dpr=Math.min(devicePixelRatio||1,2);
+  function size(){var r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+    var n=Math.round(W*H/15000);pts=[];for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3,k:Math.random()<.22})}
+  size();addEventListener('resize',size);
+  $('#home').addEventListener('pointermove',function(e){var r=cv.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top});
+  $('#home').addEventListener('pointerleave',function(){m.x=m.y=-999});
+  new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(cv);
+  function draw(){
+    requestAnimationFrame(draw);if(!vis)return;
+    x.clearRect(0,0,W,H);
+    for(var i=0;i<pts.length;i++){var p=pts[i];
+      var dx=p.x-m.x,dy=p.y-m.y,d=dx*dx+dy*dy;if(d<14000){var f=(14000-d)/14000*1.4,l=Math.sqrt(d)||1;p.x+=dx/l*f;p.y+=dy/l*f}
+      p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+      x.fillStyle=p.k?C.cy:C.g;x.globalAlpha=.7;x.fillRect(p.x-1,p.y-1,2.2,2.2);x.globalAlpha=1;
+      for(var j=i+1;j<pts.length;j++){var q=pts[j],ax=p.x-q.x,ay=p.y-q.y,dd=ax*ax+ay*ay;
+        if(dd<9500){x.strokeStyle='rgba('+C.gr+','+(.2*(1-dd/9500))+')';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}
     }
-    form.addEventListener("submit", handleSubmit)
-  </script>
-</body>
+  }
+  if(!reduce)draw();
+})();
 
+/* ---------- architecture graph ---------- */
+(function(){
+  var cv=$('#gcv'),x=cv.getContext('2d'),dpr=Math.min(devicePixelRatio||1,2),W=0,H=0,vis=false;
+  function col(g){return {core:C.g,ai:C.pk,auto:C.am,shop:C.cy,store:C.vi,api:C.tx}[g]}
+  var GN={core:'core platform',ai:'ai layer',auto:'automation',shop:'commerce connector',store:'dam storage',api:'integration layer'};
+  var N=[
+   ['core','UnoPim','core',24,'Webkul\'s open-source Product Information Management platform with 11k+ GitHub stars. I\'m a maintainer: 100+ merged PRs and 100+ code reviews across core, AI agent, data transfer, and admin API.'],
+   ['ai','AI Agent','ai',15,'AI features in Python and Node.js that bring LLMs, RAG, and MCP into product information management.'],
+   ['llm','LLMs','ai',9,'LLM integration with OpenAI, Gemini, and Claude APIs plus prompt engineering.'],
+   ['rag','RAG','ai',9,'Retrieval-augmented generation over product data.'],
+   ['mcp','MCP','ai',9,'Model Context Protocol: exposing product data and actions to AI agents.'],
+   ['api','REST API + Webhooks','api',15,'Admin API, REST Hook triggers and event-driven, queue-based processing. The backbone every connector rides on.'],
+   ['zap','Zapier','auto',14,'Official UnoPim app on Zapier: Node.js Zapier Platform app + Laravel/PHP extension. REST Hook triggers, product actions. Connects UnoPim with 9,000+ apps without code.'],
+   ['n8n','n8n','auto',14,'n8n-nodes-unopim community node (Node.js). Connects catalog operations and events with n8n workflows through REST APIs and webhooks.'],
+   ['bag','Bagisto','shop',12,'Connector and core REST API development bridging Bagisto with UnoPim for multichannel product data.'],
+   ['woo','WooCommerce','shop',12,'UnoPim to WooCommerce integration, including WPML multilingual support.'],
+   ['shop','Shopware','shop',12,'UnoPim to Shopware connector.'],
+   ['odoo','Odoo','shop',12,'UnoPim to Odoo connector.'],
+   ['bc','BigCommerce','shop',12,'UnoPim to BigCommerce connector.'],
+   ['cs','CS-Cart','shop',12,'UnoPim to CS-Cart connector.'],
+   ['ice','Icecat','shop',10,'Icecat product-content integration.'],
+   ['xml','XML Feeds','shop',10,'XML feed based product import and export integration.'],
+   ['dam','DAM Storage','store',14,'Digital asset management with pluggable object-storage back ends.'],
+   ['s3','AWS S3','store',10,'DAM object-storage integration with AWS S3.'],
+   ['az','Azure Storage','store',10,'DAM object-storage integration with Azure Storage.'],
+   ['r2','Cloudflare R2','store',10,'DAM object-storage integration with Cloudflare R2.']
+  ];
+  var E=[['core','ai'],['ai','llm'],['ai','rag'],['ai','mcp'],['core','api'],['api','zap'],['api','n8n'],['api','bag'],['api','woo'],['api','shop'],['api','odoo'],['api','bc'],['api','cs'],['api','ice'],['api','xml'],['core','dam'],['dam','s3'],['dam','az'],['dam','r2'],['ai','api']];
+  var nodes=N.map(function(a,i){var an=i/N.length*Math.PI*2;return {id:a[0],label:a[1],g:a[2],r:a[3],d:a[4],x:Math.cos(an)*180,y:Math.sin(an)*180,vx:0,vy:0}});
+  var byId={};nodes.forEach(function(n){byId[n.id]=n});
+  var edges=E.map(function(e){return {a:byId[e[0]],b:byId[e[1]],ph:Math.random(),sp:.12+Math.random()*.12}});
+  var adj={};edges.forEach(function(e){(adj[e.a.id]=adj[e.a.id]||{})[e.b.id]=1;(adj[e.b.id]=adj[e.b.id]||{})[e.a.id]=1});
+  var hot=null,sel=byId.core,drag=null,moved=false;
+  function side(){$('#gg').textContent=GN[sel.g];$('#gg').style.color=col(sel.g);$('#gt').textContent=sel.label;$('#gd').textContent=sel.d}
+  function legend(){var lg=$('#lg');lg.innerHTML='';['core','ai','api','auto','shop','store'].forEach(function(k){var d=document.createElement('div');d.innerHTML='<i style="background:'+col(k)+'"></i>'+GN[k];lg.appendChild(d)})}
+  legend();side();
+  document.addEventListener('themechange',function(){legend();side()});
+  function size(){var r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)}
+  size();addEventListener('resize',size);
+  new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(cv);
+  function step(){
+    var i,j,a,b,sc=W<600?.62:1;
+    for(i=0;i<nodes.length;i++){a=nodes[i];
+      for(j=i+1;j<nodes.length;j++){b=nodes[j];var dx=a.x-b.x,dy=a.y-b.y,d2=dx*dx+dy*dy;if(d2<1)d2=1;if(d2>160000)continue;
+        var f=(W<600?3600:8200)/d2,d=Math.sqrt(d2);dx/=d;dy/=d;a.vx+=dx*f;a.vy+=dy*f;b.vx-=dx*f;b.vy-=dy*f}
+      var gk=a.id==='core'?.02:.0035;a.vx-=a.x*gk;a.vy-=a.y*gk}
+    edges.forEach(function(e){var dx=e.b.x-e.a.x,dy=e.b.y-e.a.y,d=Math.sqrt(dx*dx+dy*dy)||1,rest=(e.a.r+e.b.r+(e.a.id==='core'||e.b.id==='core'?125:92))*sc,f=(d-rest)*.02;
+      dx/=d;dy/=d;e.a.vx+=dx*f;e.a.vy+=dy*f;e.b.vx-=dx*f;e.b.vy-=dy*f});
+    nodes.forEach(function(n){
+      if(n===drag)return;
+      n.vx*=.84;n.vy*=.84;var s=Math.hypot(n.vx,n.vy);if(s>10){n.vx*=10/s;n.vy*=10/s}
+      n.x+=n.vx;n.y+=n.vy;
+      var px=W/2-n.r-50,py=H/2-n.r-22;if(n.x>px)n.x=px;if(n.x<-px)n.x=-px;if(n.y>py)n.y=py;if(n.y<-py)n.y=-py});
+  }
+  function draw(t){
+    requestAnimationFrame(draw);if(!vis)return;
+    step();x.clearRect(0,0,W,H);x.save();x.translate(W/2,H/2);
+    var focus=hot||sel;
+    edges.forEach(function(e){
+      var on=focus&&(e.a===focus||e.b===focus);
+      x.strokeStyle=on?'rgba('+C.gr+',.75)':'rgba(150,150,175,.22)';x.lineWidth=on?1.7:1;
+      x.beginPath();x.moveTo(e.a.x,e.a.y);x.lineTo(e.b.x,e.b.y);x.stroke();
+      var p=((t/1000)*e.sp+e.ph)%1,px=e.a.x+(e.b.x-e.a.x)*p,py=e.a.y+(e.b.y-e.a.y)*p;
+      x.fillStyle=on?C.cy:'rgba('+C.gr+',.7)';x.shadowColor=on?C.cy:C.g;x.shadowBlur=on?10:4;
+      x.beginPath();x.arc(px,py,on?2.5:1.7,0,7);x.fill();x.shadowBlur=0});
+    nodes.forEach(function(n){
+      var on=focus===n||(focus&&adj[focus.id]&&adj[focus.id][n.id]),c=col(n.g),dim=focus&&!on;
+      if(n.id==='core'){var pr=(Math.sin(t/500)+1)/2;x.strokeStyle='rgba('+C.gr+','+(.2+.22*pr)+')';x.lineWidth=1;x.beginPath();x.arc(n.x,n.y,n.r+8+pr*8,0,7);x.stroke()}
+      x.globalAlpha=dim?.55:1;
+      x.fillStyle=C.panel;x.strokeStyle=c;x.lineWidth=(n===sel||n===hot)?3:1.7;
+      if(n===sel||n===hot){x.shadowColor=c;x.shadowBlur=20}
+      x.beginPath();x.arc(n.x,n.y,n.r,0,7);x.fill();x.stroke();x.shadowBlur=0;
+      x.fillStyle=c;x.globalAlpha=(dim?.55:1)*.9;x.beginPath();x.arc(n.x,n.y,n.r*.42,0,7);x.fill();
+      x.globalAlpha=dim?.75:1;x.fillStyle=on||n.id==='core'?C.tx:C.mut;
+      x.font=(n.id==='core'?'700 13px':'500 11px')+' JetBrains Mono, monospace';x.textAlign='center';
+      x.fillText(n.label,n.x,n.y+n.r+15);x.globalAlpha=1});
+    x.restore();
+  }
+  if(!reduce)requestAnimationFrame(draw);else{for(var k=0;k<400;k++)step();vis=true;draw(0)}
+  function pos(e){var r=cv.getBoundingClientRect();return {x:e.clientX-r.left-W/2,y:e.clientY-r.top-H/2}}
+  function hit(p){var b=null,bd=1e9;nodes.forEach(function(n){var d=Math.hypot(n.x-p.x,n.y-p.y);if(d<n.r+10&&d<bd){bd=d;b=n}});return b}
+  cv.addEventListener('pointerdown',function(e){var p=pos(e),n=hit(p);moved=false;if(n){drag=n;cv.classList.add('drag');if(e.pointerType==='mouse')cv.setPointerCapture(e.pointerId)}});
+  cv.addEventListener('pointermove',function(e){var p=pos(e);
+    if(drag){moved=true;drag.x=p.x;drag.y=p.y;drag.vx=drag.vy=0}
+    else{var n=hit(p);if(n!==hot){hot=n;cv.style.cursor=n?'pointer':'grab'}}});
+  function up(){if(drag){sel=drag;side()}drag=null;cv.classList.remove('drag')}
+  cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+  cv.addEventListener('pointerleave',function(){hot=null});
+  cv.addEventListener('click',function(e){if(!drag){var n=hit(pos(e));if(n){sel=n;side()}}});
+})();
+
+/* ---------- sync lab ---------- */
+(function(){
+  var CH=[['Zapier','REST Hook'],['n8n','Webhook'],['WooCommerce','REST API'],['Shopware','REST API'],['Odoo','Connector'],['Bagisto','REST API']];
+  var ver=3,busy=false,list=$('#chl'),rows=[];
+  CH.forEach(function(c){var d=document.createElement('div');d.className='ch';d.innerHTML='<div class="nm"><b>'+c[0]+'</b><small>'+c[1]+'</small></div><span class="st">idle</span><i class="pg"></i>';list.appendChild(d);rows.push({el:d,st:$('.st',d),pg:$('.pg',d)})});
+  function setS(i,cls,txt){rows[i].st.className='st '+cls;rows[i].st.textContent=txt}
+  function hl(j){return j.replace(/("(\\u[a-zA-Z0-9]{4}|\\[^u]|[^\\"])*"(\s*:)?|\b(true|false|null)\b|-?\d+(?:\.\d*)?(?:[eE][+\-]?\d+)?)/g,function(m){
+    var c='jn';if(/^"/.test(m))c=/:$/.test(m)?'jk':'js';else if(/true|false|null/.test(m))c='jb';return '<span class="'+c+'">'+esc(m)+'</span>'})}
+  var evid='draft';
+  function payload(){
+    var nm=($('#pn').value||'Untitled').trim()||'Untitled',pr=parseFloat($('#pp').value);if(isNaN(pr)||pr<0)pr=0;
+    var sk=parseInt($('#pk').value,10);if(isNaN(sk)||sk<0)sk=0;
+    return {event:'product.updated',id:evid,version:ver,sku:'UNO-1042',values:{name:nm,price:{amount:pr,currency:'USD'},stock:sk,status:$('#ps').value},channels:CH.map(function(c){return c[0].toLowerCase()})}}
+  function render(){$('#pre').innerHTML=hl(JSON.stringify(payload(),null,2))}
+  render();['pn','pp','pk','ps'].forEach(function(id){$('#'+id).addEventListener('input',function(){if(!busy){evid='draft';$('#evid').textContent='draft (unsaved)';render()}})});
+  function log(m,c){var l=$('#log');if(l.firstChild&&l.firstChild.className==='t'&&/waiting/.test(l.firstChild.textContent))l.innerHTML='';var d=document.createElement('div');d.innerHTML='<span class="t">'+ts()+'</span> <span class="'+(c||'')+'">'+m+'</span>';l.appendChild(d);l.scrollTop=l.scrollHeight}
+  $('#psave').onclick=function(){
+    if(busy)return;busy=true;$('#psave').disabled=true;ver++;
+    evid='evt_'+Math.random().toString(16).slice(2,8);$('#evid').textContent=evid;render();
+    var t0=performance.now(),pending=CH.length,chaos=$('#chaos').checked?Math.floor(Math.random()*CH.length):-1;
+    $('#log').innerHTML='';log('emit product.updated v'+ver+' ('+evid+')');log('queue: '+CH.length+' deliveries enqueued');
+    $('#qs').textContent='processing';
+    rows.forEach(function(r,i){setS(i,'q','queued');r.pg.style.transition='none';r.pg.style.width='0'});
+    CH.forEach(function(c,i){setTimeout(function(){attempt(i,1)},240+Math.random()*800+i*110)});
+    function attempt(i,n){
+      var c=CH[i],lat=Math.round(180+Math.random()*520);
+      setS(i,'s','sending...');log('POST &rarr; '+c[0]+' ('+c[1]+')'+(n>1?' retry #'+(n-1):''));
+      rows[i].pg.style.transition='width '+lat+'ms linear';rows[i].pg.style.width='100%';
+      setTimeout(function(){
+        if(i===chaos&&n===1){setS(i,'f','failed 503');log('&#10007; '+c[0]+' 503 Service Unavailable. backoff 900ms','bad');
+          rows[i].pg.style.transition='none';rows[i].pg.style.width='0';
+          setTimeout(function(){setS(i,'q','retry #1');attempt(i,2)},900)}
+        else{setS(i,'ok','synced '+lat+'ms');log('&#10003; '+c[0]+' 200 OK '+lat+'ms','ok');if(--pending===0)done()}
+      },lat)}
+    function done(){var ms=Math.round(performance.now()-t0);log('all '+CH.length+' channels in sync ('+ms+'ms total)','ok');$('#qs').textContent='in sync';busy=false;$('#psave').disabled=false}
+  };
+})();
+
+/* ---------- ask my resume agent ---------- */
+(function(){
+  var KB=[
+   {tool:'get_current_role',keys:['now','current','currently','working on','present','today','webkul','role','doing'],a:'Software Engineer at Webkul since Jan 2026. I build AI-powered features, PIM architecture, and automation for UnoPim, Webkul\'s open-source PIM, working in Python and Node.js with LLMs, RAG, and MCP.'},
+   {tool:'list_integrations',keys:['integration','connector','woocommerce','shopware','odoo','bigcommerce','cs-cart','cscart','bagisto','icecat','xml','ecommerce','e-commerce','sync'],a:'Connectors built between UnoPim and WooCommerce (WPML), Bagisto, CS-Cart, Shopware, Odoo, BigCommerce, Icecat, and XML feeds. I also built DAM object-storage integrations with AWS S3, Azure Storage, and Cloudflare R2.'},
+   {tool:'list_skills',keys:['python','node','laravel','php','javascript','typescript','language','stack','skill','tech','django','c++','know','code'],a:'Languages: Node.js, Python (Django), PHP (Laravel), JavaScript/TypeScript, C/C++. Data: MySQL, PostgreSQL, MongoDB, Elasticsearch, Redis. Tools: Git/GitHub, Bitbucket, Postman, PHPUnit, Docker, Linux.'},
+   {tool:'get_ai_experience',keys:['ai','llm','rag','mcp','agent','openai','gemini','claude','prompt','machine learning','genai'],a:'I build AI features in Python and Node.js for UnoPim as a core maintainer: LLM integration (OpenAI, Gemini, Claude APIs), RAG, MCP, AI agents, and prompt engineering, brought into product information management.'},
+   {tool:'get_oss_stats',keys:['open source','open-source','opensource','oss','unopim','maintainer','star','pull request','pr','review','github','contribut'],a:'I\'m a maintainer of UnoPim (11k+ GitHub stars): 100+ merged pull requests and 100+ code reviews across core, AI agent, data transfer, and admin API, plus the Bagisto connector and n8n node repositories.'},
+   {tool:'get_automation_work',keys:['zapier','n8n','automation','webhook','workflow','no-code','nocode'],a:'I built the official UnoPim app on Zapier (Node.js Zapier Platform app + Laravel extension, REST Hook triggers, queue-based processing, connects with 9,000+ apps) and the n8n-nodes-unopim community node.'},
+   {tool:'get_infra',keys:['aws','docker','cloud','deploy','s3','azure','r2','cloudflare','database','mysql','redis','elasticsearch','mongodb','digitalocean','devops','linux','infra'],a:'I deploy on AWS (EC2, S3) and DigitalOcean with Docker and Linux, and work with MySQL, PostgreSQL, Redis, Elasticsearch, and MongoDB. Object storage: AWS S3, Azure, Cloudflare R2.'},
+   {tool:'list_jobs',keys:['experience','years','history','career','worked','job','compan','employer','past','before'],a:'Webkul: Software Engineer (2026-now), Associate Software Engineer (2025). Alobha Technologies: Back End Developer (Jun-Dec 2024). NDMEAA: Back End Developer (Nov 2023-May 2024). LOCGFX: Back End Developer (Sep 2022-Nov 2023). 4+ years in total.'},
+   {tool:'list_projects',keys:['project','styliv','googly','symmetry','built','portfolio','made','product'],a:'UnoPim AI Agent, UnoPim Zapier Integration, UnoPim n8n Community Node, UnoPim & Bagisto Connectors, Styliv (multi-vendor e-commerce with Razorpay and Shiprocket), Googly11 (fantasy cricket backend), and Symmetry (OpenCV computer vision).'},
+   {tool:'get_location',keys:['where','location','based','noida','india','city','live','relocat'],a:'Noida, Uttar Pradesh, India.'},
+   {tool:'get_contact',keys:['contact','email','hire','reach','phone','linkedin','whatsapp','available','connect','call','talk','job offer','opportunit'],a:'Email: gd875665@gmail.com\nPhone / WhatsApp: +91 8756653868\nLinkedIn: linkedin.com/in/dripar\nGitHub: github.com/Dripar'},
+   {tool:'get_testing_practices',keys:['test','phpunit','quality','unit'],a:'I write unit and integration tests with PHPUnit for core features, and debug and optimize database queries and system stability.'}
+  ];
+  var box=$('#amsg'),busy=false;
+  function add(cls,html){var d=document.createElement('div');d.className=cls;d.innerHTML=html;box.appendChild(d);box.scrollTop=box.scrollHeight;return d}
+  function linkify(t){return esc(t).replace(/([\w.+-]+@[\w-]+\.[\w.]+)/g,'<a href="mailto:$1">$1</a>').replace(/(linkedin\.com\/in\/dripar|github\.com\/Dripar)/g,'<a href="https://$1" target="_blank" rel="noopener">$1</a>')}
+  function score(q){var l=' '+q.toLowerCase().replace(/[^a-z0-9+#\-. ]/g,' ')+' ';return KB.map(function(k){var s=0;k.keys.forEach(function(w){var needle=w.length<=3?' '+w+' ':w;if(l.indexOf(needle)>-1)s+=w.length>3?2:1});return {k:k,s:s}}).filter(function(r){return r.s>0}).sort(function(a,b){return b.s-a.s})}
+  function ask(q){
+    q=q.trim();if(!q||busy)return;busy=true;
+    add('b u',esc(q));
+    var hits=score(q),use=hits.length?hits.filter(function(h,i){return i===0||(i<2&&h.s===hits[0].s)}):[];
+    var tr=add('tr','<span>&#10022; planning...</span>');
+    var qs=esc(q.slice(0,42)),delay=reduce?0:450;
+    setTimeout(function(){
+      if(!use.length){tr.innerHTML+='<span class="t">&rarr; tool: search_resume({ query: "'+qs+'" })</span>';
+        setTimeout(function(){tr.innerHTML+='<span class="r">&larr; 0 matches</span>';reply('I only know what\'s on Dripar\'s resume. Try asking about his current role, integrations, AI work, open source, stack, or how to contact him.',true)},delay);return}
+      var i=0;(function nxt(){
+        if(i>=use.length){setTimeout(function(){reply(use.map(function(u){return u.k.a}).join('\n\n'))},delay);return}
+        var u=use[i++];tr.innerHTML+='<span class="t">&rarr; tool: '+u.k.tool+'({ query: "'+qs+'" })</span>';
+        setTimeout(function(){tr.innerHTML+='<span class="r">&larr; '+u.k.tool+': 1 record</span>';box.scrollTop=box.scrollHeight;nxt()},delay)})()
+    },delay);
+    function reply(text,soft){
+      var b=add('b a','');var i=0;
+      (function typ(){if(i<text.length){var n=reduce?text.length:2;i=Math.min(text.length,i+n);b.textContent=text.slice(0,i);box.scrollTop=box.scrollHeight;setTimeout(typ,10)}
+        else{b.innerHTML=linkify(text);busy=false;box.scrollTop=box.scrollHeight}})()
+    }
+  }
+  add('b a','Hi! I\'m a small resume agent. Ask me about Dripar\'s current role, integrations, AI work, open source, stack, or how to reach him.');
+  ['What is he working on now?','Which integrations has he built?','Does he know Python?','Open-source contributions?','Tell me about Zapier and n8n','How can I contact him?'].forEach(function(q){
+    var b=document.createElement('button');b.textContent=q;b.onclick=function(){ask(q)};$('#achips').appendChild(b)});
+  $('#aform').addEventListener('submit',function(e){e.preventDefault();var v=$('#ainp').value;$('#ainp').value='';ask(v)});
+  window.__ask=ask;
+})();
+
+/* ---------- dripar as a SKU ---------- */
+(function(){
+  var L={
+    en_US:{name:'en_US',title:'Software Engineer',category:'Engineering > Backend > AI, PIM, Automation',
+      desc:'Software Engineer with 4+ years of experience building backend systems, APIs, and automation. UnoPim open-source maintainer (11k+ GitHub stars). Focused on Python, Node.js, and AI-powered applications.',
+      location:'Noida, Uttar Pradesh, India',price:'Let\'s talk',stock:'1 (limited edition)'},
+    hi_IN:{name:'hi_IN',title:'सॉफ़्टवेयर इंजीनियर',category:'इंजीनियरिंग > बैकएंड > AI, PIM, ऑटोमेशन',
+      desc:'4+ साल के अनुभव वाला सॉफ़्टवेयर इंजीनियर, जो बैकएंड सिस्टम, API और ऑटोमेशन बनाता है। UnoPim ओपन-सोर्स का मेंटेनर (11k+ GitHub स्टार्स)। Python, Node.js और AI-आधारित एप्लिकेशन पर फ़ोकस।',
+      location:'नोएडा, उत्तर प्रदेश, भारत',price:'बात करते हैं',stock:'1 (सीमित संस्करण)'},
+    hinglish:{name:'hi_Latn',title:'Software Engineer',category:'Engineering > Backend > AI, PIM, Automation',
+      desc:'4+ saal ke experience wala Software Engineer jo backend systems, APIs aur automation banata hai. UnoPim open-source ka maintainer (11k+ GitHub stars). Python, Node.js aur AI-powered apps par focus.',
+      location:'Noida, Uttar Pradesh, India',price:'Baat karte hain',stock:'1 (limited edition)'}
+  };
+  var LB={en_US:'en_US',hi_IN:'hi_IN  \u0939\u093f\u0928\u094d\u0926\u0940',hinglish:'hinglish'};
+  var base={sku:'DRP-001',family:'software_engineer',name:'Dripar Gupta',brand:'Webkul',
+    tech:['Node.js','Python','PHP / Laravel','JavaScript / TypeScript','MCP','RAG','Docker','AWS'],
+    integ:['UnoPim','Zapier','n8n','WooCommerce','Shopware','Odoo','BigCommerce','CS-Cart','Bagisto'],
+    url:'https://dripar.github.io/Dripar/',email:'gd875665@gmail.com'};
+  var loc='en_US',ch='json',cur={txt:'',ext:'json'};
+  var CHS={json:['JSON','UnoPim-style API record'],xml:['XML','product feed'],csv:['CSV','spreadsheet import'],n8n:['n8n','webhook payload'],ld:['JSON-LD','schema.org Person, for SEO']};
+
+  function rec(){var l=L[loc];return {sku:base.sku,family:base.family,status:'enabled',locale:L[loc].name,
+    values:{name:base.name,title:l.title,brand:base.brand,category:l.category,description:l.desc,tech_stack:base.tech,integrations:base.integ,location:l.location,price:l.price,stock:l.stock,url:base.url,email:base.email}}}
+  function xe(v){return String(v).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function q(v){return '"'+String(v).replace(/"/g,'""')+'"'}
+  function hlj(j){return j.replace(/("(\\u[a-zA-Z0-9]{4}|\\[^u]|[^\\"])*"(\s*:)?|\b(true|false|null)\b|-?\d+(?:\.\d*)?(?:[eE][+\-]?\d+)?)/g,function(m){
+    var c='jn';if(/^"/.test(m))c=/:$/.test(m)?'jk':'js';else if(/true|false|null/.test(m))c='jb';return '<span class="'+c+'">'+esc(m)+'</span>'})}
+  function build(){
+    var r=rec(),v=r.values,txt,ext='json',html;
+    if(ch==='json'){txt=JSON.stringify(r,null,2)}
+    else if(ch==='n8n'){txt=JSON.stringify({event:'product.created',source:'dripar.github.io',timestamp:new Date().toISOString(),data:r},null,2)}
+    else if(ch==='ld'){var l=L[loc];txt=JSON.stringify({'@context':'https://schema.org','@type':'Person',name:base.name,jobTitle:l.title,description:l.desc,worksFor:{'@type':'Organization',name:base.brand},address:{'@type':'PostalAddress',addressLocality:'Noida',addressRegion:'Uttar Pradesh',addressCountry:'IN'},url:base.url,email:base.email,sameAs:['https://github.com/Dripar','https://linkedin.com/in/dripar'],knowsAbout:base.tech.concat(base.integ)},null,2)}
+    else if(ch==='xml'){ext='xml';
+      txt='<?xml version="1.0" encoding="UTF-8"?>\n<catalog>\n  <product sku="'+xe(r.sku)+'" family="'+r.family+'" locale="'+xe(r.locale)+'" status="enabled">\n';
+      Object.keys(v).forEach(function(k){if(Array.isArray(v[k])){txt+='    <'+k+'>\n'+v[k].map(function(i){return '      <item>'+xe(i)+'</item>'}).join('\n')+'\n    </'+k+'>\n'}else txt+='    <'+k+'>'+xe(v[k])+'</'+k+'>\n'});
+      txt+='  </product>\n</catalog>'}
+    else{ext='csv';var cols=['sku','locale'].concat(Object.keys(v));
+      var row=[r.sku,r.locale].concat(Object.keys(v).map(function(k){return Array.isArray(v[k])?v[k].join('|'):v[k]}));
+      txt=cols.join(',')+'\n'+row.map(q).join(',')}
+    if(ext==='json')html=hlj(txt);
+    else if(ext==='xml')html=esc(txt).replace(/(&lt;\/?[\w:?-]+)/g,'<span class="jk">$1</span>').replace(/(=&quot;[^&]*?&quot;)/g,'<span class="js">$1</span>');
+    else{var p=esc(txt).split('\n');html='<span class="jk">'+p[0]+'</span>\n'+p[1]}
+    return {txt:txt,ext:ext,html:html}}
+  function renderOut(){var t0=performance.now(),o=build();cur=o;$('#exout').innerHTML=o.html;
+    var n=Object.keys(rec().values).length;$('#exinfo').textContent='mapped '+n+' attributes \u2192 '+CHS[ch][0]+' ('+CHS[ch][1]+') in '+Math.max(1,Math.round(performance.now()-t0))+'ms'}
+  function renderAttrs(){var l=L[loc],v=rec().values;
+    function chips(a){return a.map(function(x){return '<span class="ch2">'+esc(x)+'</span>'}).join('')}
+    var rows=[['name',esc(v.name)],['title',esc(v.title)],['brand',esc(v.brand)],['category',esc(v.category)],['description',esc(v.description)],['tech_stack',chips(v.tech_stack)],['integrations',chips(v.integrations)],['location',esc(v.location)]];
+    $('#attrs').innerHTML=rows.map(function(r){return '<div class="at"><span class="al">'+r[0]+'</span><span class="av">'+r[1]+'</span></div>'}).join('');
+    $('#pstock').textContent='price: '+l.price+'  \u00b7  stock: '+l.stock}
+  function comp(){var bar=$('#cbar'),pc=$('#cpct');bar.style.transition='none';bar.style.width='0';pc.textContent='0%';
+    setTimeout(function(){bar.style.transition='';bar.style.width='100%'},30);
+    var t0=performance.now();(function f(t){var p=Math.min((t-t0)/900,1);pc.textContent=Math.round(100*p)+'%';if(p<1)requestAnimationFrame(f)})(t0)}
+  Object.keys(L).forEach(function(k){var b=document.createElement('button');b.textContent=LB[k];b.dataset.k=k;if(k===loc)b.className='on';
+    b.onclick=function(){loc=k;$$('#locs button').forEach(function(x){x.classList.toggle('on',x.dataset.k===k)});renderAttrs();renderOut();comp()};$('#locs').appendChild(b)});
+  Object.keys(CHS).forEach(function(k){var b=document.createElement('button');b.textContent=CHS[k][0];b.dataset.k=k;if(k===ch)b.className='on';
+    b.onclick=function(){ch=k;$$('#chtabs button').forEach(function(x){x.classList.toggle('on',x.dataset.k===k)});renderOut()};$('#chtabs').appendChild(b)});
+  $('#excopy').onclick=function(){copy(cur.txt,$('#excopy'))};
+  $('#exdl').onclick=function(){try{var bl=new Blob([cur.txt],{type:'text/plain'}),a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='dripar-gupta-'+loc+'.'+cur.ext;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500)}catch(e){}};
+  $('#hire').href='mailto:'+base.email+'?subject='+encodeURIComponent('Inquiry: SKU DRP-001 (Dripar Gupta)')+'&body='+encodeURIComponent('Hi Dripar,\n\nI found your portfolio and would like to talk about ');
+  renderAttrs();renderOut();
+  new IntersectionObserver(function(e,o){if(e[0].isIntersecting){comp();o.disconnect()}}).observe($('#cbar'));
+})();
+
+/* ---------- command palette ---------- */
+(function(){
+  var pal=$('#pal'),pin=$('#pin'),pl=$('#plist'),sel=0,items=[];
+  function go(id){var e=$(id);if(e)e.scrollIntoView({behavior:'smooth'})}
+  var ALL=[
+    ['Go to: about','#about',function(){go('#about')}],['Go to: architecture graph','#architecture',function(){go('#architecture')}],
+    ['Go to: sync-lab (live demo)','#synclab',function(){go('#synclab')}],['Go to: ask my resume (agent)','#agent',function(){go('#agent');setTimeout(function(){$('#ainp').focus({preventScroll:true})},700)}],
+    ['Go to: experience','#experience',function(){go('#experience')}],['Go to: projects','#projects',function(){go('#projects')}],['Go to: contact','#contact',function(){go('#contact')}],
+    ['Focus terminal','/',function(){go('#home');inp.focus({preventScroll:true})}],
+    ['Copy email','gd875665@gmail.com',function(){copy('gd875665@gmail.com')}],
+    ['Open GitHub','Dripar',function(){window.open('https://github.com/Dripar','_blank')}],['Open LinkedIn','in/dripar',function(){window.open('https://linkedin.com/in/dripar','_blank')}],
+    ['Open resume','resume.html',function(){location.href='resume.html'}]
+  ];
+  Object.keys(THEMES).forEach(function(k){ALL.push(['Theme: '+k,THEMES[k][2]+' mode',function(){setTheme(k)}])});
+  ALL.push(['Switch light / dark mode','toggle',toggleMode]);
+  ALL.splice(4,0,['Go to: dripar-as-a-sku','#sku',function(){go('#sku')}]);
+  function draw(){var q=pin.value.trim().toLowerCase();items=ALL.filter(function(a){return !q||(a[0]+' '+a[1]).toLowerCase().indexOf(q)>-1});if(sel>=items.length)sel=0;
+    pl.innerHTML=items.map(function(a,i){return '<div class="pi'+(i===sel?' on':'')+'" data-i="'+i+'"><span>'+esc(a[0])+'</span><small>'+esc(a[1])+'</small></div>'}).join('')||'<div class="pi">no match</div>'}
+  function open(){pal.classList.add('open');pin.value='';sel=0;draw();setTimeout(function(){pin.focus()},20)}
+  function close(){pal.classList.remove('open')}
+  function pick(i){var a=items[i];if(a){close();a[2]()}}
+  pin.addEventListener('input',function(){sel=0;draw()});
+  pin.addEventListener('keydown',function(e){
+    if(e.key==='ArrowDown'){sel=Math.min(items.length-1,sel+1);draw();e.preventDefault()}
+    else if(e.key==='ArrowUp'){sel=Math.max(0,sel-1);draw();e.preventDefault()}
+    else if(e.key==='Enter'){pick(sel)}else if(e.key==='Escape'){close()}});
+  pl.addEventListener('click',function(e){var r=e.target.closest('.pi');if(r&&r.dataset.i)pick(+r.dataset.i)});
+  pal.addEventListener('click',function(e){if(e.target===pal)close()});
+  $('#kbtn').onclick=open;
+  addEventListener('keydown',function(e){
+    if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();pal.classList.contains('open')?close():open()}
+    else if(e.key==='/'&&!pal.classList.contains('open')&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();$('#term').scrollIntoView({block:'center'});inp.focus({preventScroll:true})}
+    else if(e.key==='Escape')close()});
+})();
+
+/* ---------- stack manifest ---------- */
+(function(){
+  var S={
+    languages:['Node.js','Python (Django)','PHP (Laravel)','JavaScript/TypeScript','C/C++'],
+    ai:['AI Agents','LLM Integration','RAG','Model Context Protocol (MCP)','OpenAI / Gemini / Claude APIs','Prompt Engineering'],
+    pim_integrations:['UnoPim & Akeneo','REST APIs & Webhooks','WooCommerce','Bagisto / CS-Cart','Odoo / Shopware','Payment Gateways'],
+    automation_cloud:['Zapier Platform App','n8n Community Nodes','Event-Driven / Queues','AWS (EC2, S3)','Docker / Linux','Cloudflare R2 / Azure'],
+    databases_tools:['MySQL & PostgreSQL','MongoDB & Elasticsearch','Git/GitHub & Bitbucket','Postman','PHPUnit']
+  };
+  var n=1,h='';function L(s){h+='<div><span class="ln-n">'+(n++)+'</span>'+s+'</div>'}
+  L('<span class="br">{</span>');
+  L('<span style="padding-left:24px"><span class="ky">"name"</span>: <span class="st2">"dripar-gupta"</span>,</span>');
+  L('<span style="padding-left:24px"><span class="ky">"role"</span>: <span class="st2">"Software Engineer @ Webkul"</span>,</span>');
+  L('<span style="padding-left:24px"><span class="ky">"stack"</span>: <span class="br">{</span></span>');
+  var ks=Object.keys(S);
+  ks.forEach(function(k,i){
+    L('<span style="padding-left:48px"><span class="ky">"'+k+'"</span>: <span class="br">[</span></span>');
+    S[k].forEach(function(v,j){L('<span style="padding-left:72px"><span class="it">"'+esc(v)+'"</span>'+(j<S[k].length-1?',':'')+'</span>')});
+    L('<span style="padding-left:48px"><span class="br">]</span>'+(i<ks.length-1?',':'')+'</span>');
+  });
+  L('<span style="padding-left:24px"><span class="br">}</span>,</span>');
+  L('<span style="padding-left:24px"><span class="ky">"status"</span>: <span class="st2">"shipping"</span> <span class="cm">// always</span></span>');
+  L('<span class="br">}</span>');
+  $('#manifest').innerHTML=h;
+})();
+})();
+</script>
+</body>
 </html>
