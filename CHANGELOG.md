@@ -1,5 +1,8 @@
 # Changelog
 
+## [2026-12-20]
+- Updated CV and portfolio content.
+
 ## [Unreleased]
 - Completely redesigned `resume.html` to a clean, ATS-compliant single-column layout.
 - Migrated primary fonts to **Inter** for better ATS parsability and minimal aesthetic.

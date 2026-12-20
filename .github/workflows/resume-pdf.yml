@@ -1,0 +1,48 @@
+name: Generate Resume PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - resume.html
+      - scripts/generate-resume-pdf.js
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: resume-pdf
+  cancel-in-progress: true
+
+jobs:
+  build-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install puppeteer-core
+        run: npm install --no-save puppeteer-core@23
+
+      - name: Generate PDF
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+        run: node scripts/generate-resume-pdf.js
+
+      - name: Commit updated PDF
+        run: |
+          if git diff --quiet -- assets/Dripar_Gupta_Resume.pdf; then
+            echo "PDF unchanged, nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/Dripar_Gupta_Resume.pdf
+          git commit -m "Update resume PDF"
+          git push
