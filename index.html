@@ -763,7 +763,7 @@ function startHero(){
     else if(ci>0){ci--;setTimeout(type,30)}else{del=false;ri=(ri+1)%roles.length;setTimeout(type,280)}})();
   demo();
 }
-if(!window.__bootActive)startHero();
+if(!window.__bootActive)setTimeout(startHero,0);
 
 /* ---------- terminal ---------- */
 var out=$('#tout'),inp=$('#tin'),hist=[],hi=0,userTouched=false;
