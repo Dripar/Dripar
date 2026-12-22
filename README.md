@@ -5,6 +5,8 @@
 🎯 Passionate about crafting scalable, efficient, and secure web applications  
 🚀 Always learning, always building
 
+🔗 [Portfolio](https://dripar.github.io/Dripar/) | [LinkedIn](https://www.linkedin.com/in/dripar) | [GitHub (work)](https://github.com/dripar-webkul)
+
 ---
 
 🛠️ **Tech Stack**  
