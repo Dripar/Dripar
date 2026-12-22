@@ -1,0 +1,20 @@
+# Dripar Gupta
+
+> Software Engineer at Webkul (Noida, India) and maintainer of UnoPim, an open-source Product Information Management (PIM) platform with 11k+ GitHub stars. Works with Python, Node.js, PHP/Laravel, AI agents, LLMs, RAG, MCP, n8n and Zapier.
+
+Dripar Gupta has 4+ years of experience building backend systems, APIs and automation, and now focuses on Python, Node.js and AI-powered applications. He built the official UnoPim Zapier integration and the n8n-nodes-unopim community node, and has 100+ merged pull requests across UnoPim.
+
+## Profile
+
+- [Portfolio](https://dripar.github.io/Dripar/): About, skills, experience and projects
+- [Full profile for AI tools](https://dripar.github.io/Dripar/llms-full.txt): Complete experience, skills and projects in one text file
+- [LinkedIn](https://www.linkedin.com/in/dripar): Professional profile and posts on AI engineering, system design and backend development
+- [GitHub (work)](https://github.com/dripar-webkul): Open-source contributions to UnoPim
+- [GitHub (personal)](https://github.com/Dripar): Personal repositories
+
+## Projects
+
+- [UnoPim](https://github.com/unopim/unopim): Open-source Laravel PIM; maintainer, including its AI agent features
+- [UnoPim Zapier integration](https://zapier.com/apps/unopim/integrations): Official Zapier app, built with Node.js and Laravel
+- [n8n-nodes-unopim](https://github.com/unopim/n8n-nodes-unopim): n8n community node for UnoPim, built with Node.js
+- [UnoPim Bagisto connector](https://github.com/unopim/bagisto-connector): Syncs product data between UnoPim and Bagisto

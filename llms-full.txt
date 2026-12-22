@@ -1,0 +1,93 @@
+# Dripar Gupta - Full Profile
+
+> Software Engineer at Webkul (Noida, India) and maintainer of UnoPim, an open-source Product Information Management (PIM) platform with 11k+ GitHub stars. Works with Python, Node.js, PHP/Laravel, AI agents, LLMs, RAG, MCP, n8n and Zapier.
+
+Last updated: 2026-12-23
+
+## Quick facts
+
+- Name: Dripar Gupta
+- Current role: Software Engineer at Webkul (since January 2026; at Webkul since January 2025)
+- Location: Noida, Uttar Pradesh, India
+- Experience: 4+ years (since September 2022)
+- Focus: Python, Node.js, AI agents, backend development, automation
+- Open source: Maintainer of UnoPim, with 100+ merged pull requests and 100+ code reviews
+
+## About
+
+Dripar Gupta is a Software Engineer at Webkul with 4+ years of experience building backend systems, APIs and automation, now focused on Python, Node.js and AI-powered applications.
+
+He is a maintainer of UnoPim, Webkul's open-source PIM platform, contributing across core, AI agent, data transfer and admin API. He built the official UnoPim Zapier integration and the n8n-nodes-unopim community node, plus connectors for WooCommerce, Shopware, Odoo, BigCommerce, CS-Cart and Bagisto.
+
+## Skills
+
+- Languages: Python, JavaScript, TypeScript, PHP, SQL
+- Frameworks and runtime: Node.js, Django, Laravel, Vue.js
+- AI and LLMs: AI agents, LLM integration, RAG, Model Context Protocol (MCP), OpenAI API, Gemini API, Claude API, prompt engineering
+- Automation: n8n (custom nodes), Zapier Platform, webhooks, event-driven workflows, queues
+- Cloud and DevOps: AWS (EC2, S3), DigitalOcean, Azure Storage, Cloudflare R2, Docker, Linux
+- Databases and search: MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch
+- PIM and e-commerce: UnoPim, Akeneo, Bagisto, WooCommerce, CS-Cart, Shopware, Odoo, BigCommerce, Icecat
+- Payments and commerce APIs: PayU, Razorpay, Shiprocket
+- Tools: Git, GitHub, Bitbucket, Postman, PHPUnit
+
+## Experience
+
+### Software Engineer, Webkul (January 2026 - Present, Noida)
+
+- Maintainer of UnoPim: 100+ merged pull requests and 100+ code reviews across core, AI agent, data transfer and admin API, plus the Bagisto connector and n8n node repositories.
+- Builds AI agent features for UnoPim in Python and Node.js, using LLM APIs, RAG and MCP to work with product catalog data.
+- Maintains the official UnoPim Zapier integration and the n8n-nodes-unopim community node.
+- Deploys applications on AWS and DigitalOcean with Docker; works with MySQL, Redis and Elasticsearch.
+
+### Associate Software Engineer, Webkul (January 2025 - December 2025, Noida)
+
+- Customized UnoPim for advanced catalog workflows, tier pricing, product history and multichannel product data sync.
+- Built integrations between UnoPim and WooCommerce (with WPML), Bagisto, CS-Cart, Shopware, Odoo, BigCommerce, Icecat and XML feeds.
+- Built the official UnoPim Zapier integration (Node.js Zapier Platform app and Laravel extension) and the n8n-nodes-unopim community node.
+- Implemented digital asset storage with AWS S3, Azure Storage and Cloudflare R2.
+
+### Back End Developer, Alobha Technologies Pvt. Ltd (June 2024 - December 2024, Noida)
+
+- Developed Styliv, a multi-vendor e-commerce platform with Razorpay payments and Shiprocket order fulfillment.
+- Designed and implemented a SaaS-based HRMS with automated payroll and multi-level leave approvals.
+- Deployed and maintained applications on AWS and DigitalOcean; wrote unit tests (PHPUnit) and integration tests.
+
+### Back End Developer, NDMEAA (November 2023 - May 2024, Lucknow)
+
+- Built the backend of Googly11, a fantasy cricket app, using PHP and Laravel.
+- Integrated RapidAPI for live match scores, player statistics and team performance.
+- Developed REST APIs for team creation and live contests.
+
+### Back End Developer, Locgfx (September 2022 - November 2023, New Delhi)
+
+- Developed REST APIs and admin dashboards with multi-login support for SaaS tools such as Kidseau.
+- Worked on Ataraxis, a tele-health SaaS platform, implementing video calling and appointment booking.
+
+## Projects
+
+### UnoPim AI Agent
+AI features in Python and Node.js that bring LLMs, RAG and MCP into product information management.
+Source: https://github.com/unopim/unopim
+
+### UnoPim Zapier Integration
+Official UnoPim app on Zapier: the Node.js Zapier Platform app and the Laravel/PHP extension, with REST Hook triggers, product actions and queue-based processing.
+Live app: https://zapier.com/apps/unopim/integrations
+
+### n8n-nodes-unopim
+n8n community node that connects UnoPim catalog operations and events with n8n workflows through REST APIs and webhooks.
+Source: https://github.com/unopim/n8n-nodes-unopim
+
+### UnoPim and Bagisto connector
+REST API development and integration that syncs product data between Bagisto and UnoPim.
+Source: https://github.com/unopim/bagisto-connector
+
+### Symmetry
+Personal computer-vision project that detects lines of symmetry in images, using Python and OpenCV.
+
+## Links
+
+- Portfolio: https://dripar.github.io/Dripar/
+- LinkedIn: https://www.linkedin.com/in/dripar
+- GitHub (work): https://github.com/dripar-webkul
+- GitHub (personal): https://github.com/Dripar
